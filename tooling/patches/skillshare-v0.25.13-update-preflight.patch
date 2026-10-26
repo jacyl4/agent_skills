@@ -1,0 +1,164 @@
+diff --git a/internal/server/handler_update.go b/internal/server/handler_update.go
+index b19c8cc..834046a 100644
+--- a/internal/server/handler_update.go
++++ b/internal/server/handler_update.go
+@@ -1,6 +1,7 @@
+ package server
+ 
+ import (
++	"context"
+ 	"errors"
+ 	"fmt"
+ 	"log"
+@@ -12,6 +13,7 @@ import (
+ 	"time"
+ 
+ 	"skillshare/internal/audit"
++	"skillshare/internal/check"
+ 	"skillshare/internal/config"
+ 	"skillshare/internal/install"
+ 	"skillshare/internal/sourcewalk"
+@@ -377,6 +379,21 @@ func (s *Server) updateRegularSkill(name, skillPath string, force, skipAudit boo
+ 	if entry == nil {
+ 		return updateResultItem{Name: name, Action: "error", Message: "no metadata found"}
+ 	}
++	// Mirror the native CLI check before reinstalling. Current skills must not
++	// lose local notices, and deleted upstream paths remain usable locally.
++	if entry.RepoURL != "" {
++		resolved, err := check.Plan([]check.Skill{{Name: name, Entry: entry}}, s.projectRoot).Run(context.Background(), check.Options{})
++		if err != nil {
++			return updateResultItem{Name: name, Action: "error", Message: err.Error()}
++		}
++		if len(resolved) != 1 {
++			return updateResultItem{Name: name, Action: "error", Message: "update check returned no result"}
++		}
++		if stop := regularUpdatePreflight(resolved[0], force); stop != nil {
++			return *stop
++		}
++	}
++
+ 	source, err := install.ParseSourceWithOptions(entry.Source, s.parseOpts())
+ 	if err != nil {
+ 		return updateResultItem{
+@@ -510,3 +527,24 @@ func (s *Server) trackProjectLock() func() {
+ 		}
+ 	}
+ }
++
++// regularUpdatePreflight never treats a remote failure as permission to write.
++func regularUpdatePreflight(result check.SkillResult, force bool) *updateResultItem {
++	item := &updateResultItem{Name: result.Name}
++	switch result.Status {
++	case "stale":
++		item.Action = "skipped"
++		item.Message = "upstream skill path was removed; local skill and metadata preserved"
++	case "error":
++		item.Action = "error"
++		item.Message = result.Message
++	case "up_to_date":
++		if force {
++			return nil
++		}
++		item.Action = "up-to-date"
++	default:
++		return nil
++	}
++	return item
++}
+diff --git a/internal/server/handler_update_preflight_test.go b/internal/server/handler_update_preflight_test.go
+new file mode 100644
+index 0000000..7d41cef
+--- /dev/null
++++ b/internal/server/handler_update_preflight_test.go
+@@ -0,0 +1,91 @@
++package server
++
++import (
++	"os"
++	"path/filepath"
++	"skillshare/internal/check"
++	"skillshare/internal/install"
++	"strings"
++	"testing"
++)
++
++func TestRegularUpdatePreflight(t *testing.T) {
++	for _, tt := range []struct {
++		status string
++		force  bool
++		action string
++	}{
++		{"up_to_date", false, "up-to-date"},
++		{"stale", false, "skipped"},
++		{"stale", true, "skipped"},
++		{"error", false, "error"},
++		{"error", true, "error"},
++		{"up_to_date", true, ""},
++		{"update_available", false, ""},
++	} {
++		t.Run(tt.status+map[bool]string{true: "-force", false: ""}[tt.force], func(t *testing.T) {
++			got := regularUpdatePreflight(check.SkillResult{Name: "group/skill", Status: tt.status, Message: "remote failed"}, tt.force)
++			if tt.action == "" {
++				if got != nil {
++					t.Fatalf("unexpected stop: %+v", got)
++				}
++				return
++			}
++			if got == nil || got.Action != tt.action || got.Name != "group/skill" {
++				t.Fatalf("got %+v; want %s", got, tt.action)
++			}
++		})
++	}
++}
++
++func TestUpdateRegularSkill_PreflightPreservesLocalFiles(t *testing.T) {
++	for _, stale := range []bool{false, true} {
++		t.Run(map[bool]string{false: "current", true: "removed-upstream"}[stale], func(t *testing.T) {
++			s, src := newTestServer(t)
++			remote := t.TempDir()
++			initGitRepo(t, remote)
++			remoteName := "sample"
++			if stale {
++				remoteName = "another"
++			}
++			os.MkdirAll(filepath.Join(remote, "skills", remoteName), 0755)
++			os.WriteFile(filepath.Join(remote, "skills", remoteName, "SKILL.md"), []byte("---\nname: "+remoteName+"\n---\n# Remote"), 0644)
++			runGit(t, remote, "add", ".")
++			runGit(t, remote, "commit", "-m", "skill")
++			commit := strings.TrimSpace(string(runGit(t, remote, "rev-parse", "HEAD")))
++			if stale {
++				commit = strings.Repeat("0", 40)
++			}
++			local := filepath.Join(src, "sample")
++			os.MkdirAll(local, 0755)
++			for _, file := range []string{"SKILL.md", "LICENSE"} {
++				os.WriteFile(filepath.Join(local, file), []byte("local unchanged"), 0644)
++			}
++			store := install.NewMetadataStore()
++			store.Set("sample", &install.MetadataEntry{Source: "file://" + remote + "//skills/sample", RepoURL: "file://" + remote, Subdir: "skills/sample", Version: commit[:7], Commit: commit, TreeHash: strings.Repeat("1", 40)})
++			if err := store.Save(src); err != nil {
++				t.Fatal(err)
++			}
++			s.skillsStore = store
++			before, _ := os.ReadFile(filepath.Join(src, install.MetadataFileName))
++			result := s.updateRegularSkill("sample", local, false, false)
++			want := "up-to-date"
++			if stale {
++				want = "skipped"
++			}
++			if result.Action != want {
++				t.Fatalf("got %+v; want %s", result, want)
++			}
++			for _, file := range []string{"SKILL.md", "LICENSE"} {
++				data, err := os.ReadFile(filepath.Join(local, file))
++				if err != nil || string(data) != "local unchanged" {
++					t.Fatalf("local %s changed", file)
++				}
++			}
++			after, _ := os.ReadFile(filepath.Join(src, install.MetadataFileName))
++			if string(before) != string(after) {
++				t.Fatal("metadata changed")
++			}
++		})
++	}
++}

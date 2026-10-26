@@ -5,26 +5,27 @@
       "source": "https://github.com/cloudflare/skills/skills/web-perf",
       "type": "github-subdir",
       "group": "automation/web",
-      "installed_at": "2026-10-23T10:05:01.167296525+08:00",
+      "installed_at": "2026-10-26T09:52:33.803261848+08:00",
       "repo_url": "https://github.com/cloudflare/skills.git",
       "subdir": "skills/web-perf",
       "version": "86505e4",
       "tree_hash": "c4c15a909ae86c00d4fbf841238bbf56eb505ac8",
       "commit": "86505e44f87d801aa1864a3c4109e9a8ae5c409f",
       "file_hashes": {
-        "SKILL.md": "sha256:79c531e95ca4d96a7de920c28c127c2c09ec55cd452a92222267d2954580be23"
+        "SKILL.md": "sha256:79c531e95ca4d96a7de920c28c127c2c09ec55cd452a92222267d2954580be23",
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
       }
     },
     "documents/morph-ppt": {
       "source": "https://github.com/iOfficeAI/OfficeCLI/skills/morph-ppt",
       "type": "github-subdir",
       "group": "documents",
-      "installed_at": "2026-10-23T10:04:13.48661181+08:00",
+      "installed_at": "2026-10-26T09:51:50.472326911+08:00",
       "repo_url": "https://github.com/iOfficeAI/OfficeCLI.git",
       "subdir": "skills/morph-ppt",
-      "version": "06ab520",
+      "version": "545ce51",
       "tree_hash": "87d271edeb0e66133e200c1a3885aa64e16721ab",
-      "commit": "06ab520135a5289d0556d3e47fc2d42523f86547",
+      "commit": "545ce515f9ee6d431b0a76067c697f85c0191da2",
       "file_hashes": {
         "SKILL.md": "sha256:0d7e196f30061e4da8a29fb4fd3f995f6130f02708a98615e28459594a28c07a",
         "reference/decision-rules.md": "sha256:e1ab8c7b2071cb1947913e0dfef36ce7e4e7cec6ff8beb92a4775c5435adc96a",
@@ -136,344 +137,386 @@
         "reference/styles/warm--playful-organic/build.sh": "sha256:c3335b8275e9c8f5a6a5f2358487ed1c968c663834f59e85e9c2e623d9bbd24f",
         "reference/styles/warm--playful-organic/style.md": "sha256:5fa311bfe1c28dbb33b5bd61676b31d7768bf972edc8e23afe5872e72fc5b136",
         "reference/styles/warm--sunset-mosaic/style.md": "sha256:3a4db863f356b4d8174f52b0f646c35f0fe441f0d16342948b6a699fd4666227",
-        "reference/styles/warm--vital-bloom/style.md": "sha256:8b928419cb4b76b72eee0db9868da79fcc06a062a9cd0929f14bf9900a167f7b"
+        "reference/styles/warm--vital-bloom/style.md": "sha256:8b928419cb4b76b72eee0db9868da79fcc06a062a9cd0929f14bf9900a167f7b",
+        "LICENSE": "sha256:7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
+        "NOTICE": "sha256:3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b"
       }
     },
     "documents/morph-ppt-3d": {
       "source": "https://github.com/iOfficeAI/OfficeCLI/skills/morph-ppt-3d",
       "type": "github-subdir",
       "group": "documents",
-      "installed_at": "2026-10-23T10:04:16.373565403+08:00",
+      "installed_at": "2026-10-26T09:51:53.292038066+08:00",
       "repo_url": "https://github.com/iOfficeAI/OfficeCLI.git",
       "subdir": "skills/morph-ppt-3d",
-      "version": "06ab520",
+      "version": "545ce51",
       "tree_hash": "4411a170cce777b800361ad59a4fdec9f208a969",
-      "commit": "06ab520135a5289d0556d3e47fc2d42523f86547",
+      "commit": "545ce515f9ee6d431b0a76067c697f85c0191da2",
       "file_hashes": {
-        "SKILL.md": "sha256:951080c11ac0995fc3e4fb9a09a67fa6c8f02f353bf735e7ec6f6c02cab9fdad"
+        "SKILL.md": "sha256:951080c11ac0995fc3e4fb9a09a67fa6c8f02f353bf735e7ec6f6c02cab9fdad",
+        "LICENSE": "sha256:7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
+        "NOTICE": "sha256:3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b"
       }
     },
     "documents/officecli": {
       "source": "https://github.com/iOfficeAI/OfficeCLI/skills/officecli",
       "type": "github-subdir",
       "group": "documents",
-      "installed_at": "2026-10-23T10:04:18.459179641+08:00",
+      "installed_at": "2026-10-26T09:51:55.481336727+08:00",
       "repo_url": "https://github.com/iOfficeAI/OfficeCLI.git",
       "subdir": "skills/officecli",
-      "version": "06ab520",
+      "version": "545ce51",
       "tree_hash": "45a58548a75165752bcd57302e4ad2431890aaa5",
-      "commit": "06ab520135a5289d0556d3e47fc2d42523f86547",
+      "commit": "545ce515f9ee6d431b0a76067c697f85c0191da2",
       "file_hashes": {
-        "SKILL.md": "sha256:c950d285ce60021712b4753fb2d9f592308d5622bab776229061dfecb1ce55d4"
+        "SKILL.md": "sha256:c950d285ce60021712b4753fb2d9f592308d5622bab776229061dfecb1ce55d4",
+        "LICENSE": "sha256:7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
+        "NOTICE": "sha256:3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b"
       }
     },
     "documents/officecli-academic-paper": {
       "source": "https://github.com/iOfficeAI/OfficeCLI/skills/officecli-academic-paper",
       "type": "github-subdir",
       "group": "documents",
-      "installed_at": "2026-10-23T10:04:20.625117091+08:00",
+      "installed_at": "2026-10-26T09:51:57.532096893+08:00",
       "repo_url": "https://github.com/iOfficeAI/OfficeCLI.git",
       "subdir": "skills/officecli-academic-paper",
-      "version": "06ab520",
+      "version": "545ce51",
       "tree_hash": "d039f069c6c790f7aeb4dc2f70181ee5368de918",
-      "commit": "06ab520135a5289d0556d3e47fc2d42523f86547",
+      "commit": "545ce515f9ee6d431b0a76067c697f85c0191da2",
       "file_hashes": {
-        "SKILL.md": "sha256:573292e01c2b9b9885c6cd24ffec5f808d88f8a1868aa0e962bcab9a479f40e5"
+        "SKILL.md": "sha256:573292e01c2b9b9885c6cd24ffec5f808d88f8a1868aa0e962bcab9a479f40e5",
+        "LICENSE": "sha256:7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
+        "NOTICE": "sha256:3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b"
       }
     },
     "documents/officecli-data-dashboard": {
       "source": "https://github.com/iOfficeAI/OfficeCLI/skills/officecli-data-dashboard",
       "type": "github-subdir",
       "group": "documents",
-      "installed_at": "2026-10-23T10:04:22.719334379+08:00",
+      "installed_at": "2026-10-26T09:51:59.548802145+08:00",
       "repo_url": "https://github.com/iOfficeAI/OfficeCLI.git",
       "subdir": "skills/officecli-data-dashboard",
-      "version": "06ab520",
+      "version": "545ce51",
       "tree_hash": "25041e7c1642bfc16b7fd01125fb7f879b832327",
-      "commit": "06ab520135a5289d0556d3e47fc2d42523f86547",
+      "commit": "545ce515f9ee6d431b0a76067c697f85c0191da2",
       "file_hashes": {
-        "SKILL.md": "sha256:e05a3718e4d4f93c9df4d699006e5294158a91c40e1ee087d848d50d1b4d0af0"
+        "SKILL.md": "sha256:e05a3718e4d4f93c9df4d699006e5294158a91c40e1ee087d848d50d1b4d0af0",
+        "LICENSE": "sha256:7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
+        "NOTICE": "sha256:3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b"
       }
     },
     "documents/officecli-docx": {
       "source": "https://github.com/iOfficeAI/OfficeCLI/skills/officecli-docx",
       "type": "github-subdir",
       "group": "documents",
-      "installed_at": "2026-10-23T10:04:25.800412987+08:00",
+      "installed_at": "2026-10-26T09:52:01.607984504+08:00",
       "repo_url": "https://github.com/iOfficeAI/OfficeCLI.git",
       "subdir": "skills/officecli-docx",
-      "version": "06ab520",
+      "version": "545ce51",
       "tree_hash": "abf90495be3693cef7ba3168561275bb731dacfc",
-      "commit": "06ab520135a5289d0556d3e47fc2d42523f86547",
+      "commit": "545ce515f9ee6d431b0a76067c697f85c0191da2",
       "file_hashes": {
-        "SKILL.md": "sha256:a5a294fc04ec9983d766cec70887d563f3337e13a8a25db37d5a522bd37fc298"
+        "SKILL.md": "sha256:a5a294fc04ec9983d766cec70887d563f3337e13a8a25db37d5a522bd37fc298",
+        "LICENSE": "sha256:7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
+        "NOTICE": "sha256:3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b"
       }
     },
     "documents/officecli-financial-model": {
       "source": "https://github.com/iOfficeAI/OfficeCLI/skills/officecli-financial-model",
       "type": "github-subdir",
       "group": "documents",
-      "installed_at": "2026-10-23T10:04:28.0187781+08:00",
+      "installed_at": "2026-10-26T09:52:03.681072428+08:00",
       "repo_url": "https://github.com/iOfficeAI/OfficeCLI.git",
       "subdir": "skills/officecli-financial-model",
-      "version": "06ab520",
+      "version": "545ce51",
       "tree_hash": "480002acbb1fb51dae321e6238c08b5b166d5db8",
-      "commit": "06ab520135a5289d0556d3e47fc2d42523f86547",
+      "commit": "545ce515f9ee6d431b0a76067c697f85c0191da2",
       "file_hashes": {
-        "SKILL.md": "sha256:65280bce9537ff3192bbc8fe1ad94980662929a71390b258d7f38f24772d8c9e"
+        "SKILL.md": "sha256:65280bce9537ff3192bbc8fe1ad94980662929a71390b258d7f38f24772d8c9e",
+        "LICENSE": "sha256:7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
+        "NOTICE": "sha256:3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b"
       }
     },
     "documents/officecli-pitch-deck": {
       "source": "https://github.com/iOfficeAI/OfficeCLI/skills/officecli-pitch-deck",
       "type": "github-subdir",
       "group": "documents",
-      "installed_at": "2026-10-23T10:04:30.301621686+08:00",
+      "installed_at": "2026-10-26T09:52:05.727989419+08:00",
       "repo_url": "https://github.com/iOfficeAI/OfficeCLI.git",
       "subdir": "skills/officecli-pitch-deck",
-      "version": "06ab520",
+      "version": "545ce51",
       "tree_hash": "38688f9db1544a7d0b9bb1842eff6afafc1ff37f",
-      "commit": "06ab520135a5289d0556d3e47fc2d42523f86547",
+      "commit": "545ce515f9ee6d431b0a76067c697f85c0191da2",
       "file_hashes": {
-        "SKILL.md": "sha256:6b59efdc094451945fd059548771326cce4bd2e3544d0659d3d6acf0825ea2b1"
+        "SKILL.md": "sha256:6b59efdc094451945fd059548771326cce4bd2e3544d0659d3d6acf0825ea2b1",
+        "LICENSE": "sha256:7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
+        "NOTICE": "sha256:3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b"
       }
     },
     "documents/officecli-pptx": {
       "source": "https://github.com/iOfficeAI/OfficeCLI/skills/officecli-pptx",
       "type": "github-subdir",
       "group": "documents",
-      "installed_at": "2026-10-23T10:04:32.695298669+08:00",
+      "installed_at": "2026-10-26T09:52:07.790480179+08:00",
       "repo_url": "https://github.com/iOfficeAI/OfficeCLI.git",
       "subdir": "skills/officecli-pptx",
-      "version": "06ab520",
+      "version": "545ce51",
       "tree_hash": "d3be17be1676dadd81494085fe530eeccf867e79",
-      "commit": "06ab520135a5289d0556d3e47fc2d42523f86547",
+      "commit": "545ce515f9ee6d431b0a76067c697f85c0191da2",
       "file_hashes": {
-        "SKILL.md": "sha256:0d53192751d5770984f16f3c34f9923377651555c667150d7f96e16e8c9757b3"
+        "SKILL.md": "sha256:0d53192751d5770984f16f3c34f9923377651555c667150d7f96e16e8c9757b3",
+        "LICENSE": "sha256:7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
+        "NOTICE": "sha256:3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b"
       }
     },
     "documents/officecli-word-form": {
       "source": "https://github.com/iOfficeAI/OfficeCLI/skills/officecli-word-form",
       "type": "github-subdir",
       "group": "documents",
-      "installed_at": "2026-10-23T10:04:34.899792017+08:00",
+      "installed_at": "2026-10-26T09:52:10.047941429+08:00",
       "repo_url": "https://github.com/iOfficeAI/OfficeCLI.git",
       "subdir": "skills/officecli-word-form",
-      "version": "06ab520",
+      "version": "545ce51",
       "tree_hash": "75e2298b23815c38de733652dd36bb313368a849",
-      "commit": "06ab520135a5289d0556d3e47fc2d42523f86547",
+      "commit": "545ce515f9ee6d431b0a76067c697f85c0191da2",
       "file_hashes": {
-        "SKILL.md": "sha256:6c6154954089d8b6363a7a49263c986c3795cd438092ff3b0aacf0b32017d039"
+        "SKILL.md": "sha256:6c6154954089d8b6363a7a49263c986c3795cd438092ff3b0aacf0b32017d039",
+        "LICENSE": "sha256:7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
+        "NOTICE": "sha256:3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b"
       }
     },
     "documents/officecli-xlsx": {
       "source": "https://github.com/iOfficeAI/OfficeCLI/skills/officecli-xlsx",
       "type": "github-subdir",
       "group": "documents",
-      "installed_at": "2026-10-23T10:04:37.051569124+08:00",
+      "installed_at": "2026-10-26T09:52:12.213236986+08:00",
       "repo_url": "https://github.com/iOfficeAI/OfficeCLI.git",
       "subdir": "skills/officecli-xlsx",
-      "version": "06ab520",
+      "version": "545ce51",
       "tree_hash": "cdd166588a11d9790f65e601581c9806e9a20882",
-      "commit": "06ab520135a5289d0556d3e47fc2d42523f86547",
+      "commit": "545ce515f9ee6d431b0a76067c697f85c0191da2",
       "file_hashes": {
-        "SKILL.md": "sha256:95ed125c9c06defda5a9abc9a9a1d7329e8b183c74a4a6b9b8eab2e1529ebb90"
+        "SKILL.md": "sha256:95ed125c9c06defda5a9abc9a9a1d7329e8b183c74a4a6b9b8eab2e1529ebb90",
+        "LICENSE": "sha256:7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
+        "NOTICE": "sha256:3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b"
       }
     },
     "engineering/communication/cavecrew": {
       "source": "https://github.com/JuliusBrussee/caveman/skills/cavecrew",
       "type": "github-subdir",
       "group": "engineering/communication",
-      "installed_at": "2026-10-23T10:02:52.509605244+08:00",
+      "installed_at": "2026-10-26T09:50:28.034509921+08:00",
       "repo_url": "https://github.com/JuliusBrussee/caveman.git",
       "subdir": "skills/cavecrew",
-      "version": "bad48a0",
+      "version": "9b68f7e",
       "tree_hash": "94c53a8c99ee75ca94245b60c6a4e97f79c02987",
-      "commit": "bad48a0e1df55e05e3f52249afa35ecc1909ee76",
+      "commit": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
       "file_hashes": {
         "README.md": "sha256:42e9972951719548b83402c726e8c07a01305e609c3d49626d1cab7dc5af7315",
-        "SKILL.md": "sha256:534c0a70d4c7728815214a11e80e66cecbd2104f905f96414e6e32504381c002"
+        "SKILL.md": "sha256:534c0a70d4c7728815214a11e80e66cecbd2104f905f96414e6e32504381c002",
+        "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc"
       }
     },
     "engineering/communication/caveman": {
       "source": "https://github.com/JuliusBrussee/caveman/skills/caveman",
       "type": "github-subdir",
       "group": "engineering/communication",
-      "installed_at": "2026-10-23T10:02:54.799993226+08:00",
+      "installed_at": "2026-10-26T09:50:30.372367016+08:00",
       "repo_url": "https://github.com/JuliusBrussee/caveman.git",
       "subdir": "skills/caveman",
-      "version": "bad48a0",
+      "version": "9b68f7e",
       "tree_hash": "b314dd99b2b8723aae2de5a22079914567f2e58f",
-      "commit": "bad48a0e1df55e05e3f52249afa35ecc1909ee76",
+      "commit": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
       "file_hashes": {
         "README.md": "sha256:e8b22f37ccb204bd00cdf98c723c0df37aeda1f5863e9ad1d634f5c839d99e5d",
-        "SKILL.md": "sha256:415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b"
+        "SKILL.md": "sha256:415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b",
+        "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc"
       }
     },
     "engineering/communication/caveman-commit": {
       "source": "https://github.com/JuliusBrussee/caveman/skills/caveman-commit",
       "type": "github-subdir",
       "group": "engineering/communication",
-      "installed_at": "2026-10-23T10:02:56.989533129+08:00",
+      "installed_at": "2026-10-26T09:50:32.438292922+08:00",
       "repo_url": "https://github.com/JuliusBrussee/caveman.git",
       "subdir": "skills/caveman-commit",
-      "version": "bad48a0",
+      "version": "9b68f7e",
       "tree_hash": "7b600195c1d3cdd277dc608c56384c86afb7ec11",
-      "commit": "bad48a0e1df55e05e3f52249afa35ecc1909ee76",
+      "commit": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
       "file_hashes": {
         "README.md": "sha256:a2e82924b487fc1845114c247b47c2d3c2d1bd60f90bbfa60e9831319eb964fa",
-        "SKILL.md": "sha256:c788a282fc75b981b421dfdad5d84ea7f83f946c126daa39cfc7d3f97845e193"
+        "SKILL.md": "sha256:c788a282fc75b981b421dfdad5d84ea7f83f946c126daa39cfc7d3f97845e193",
+        "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc"
       }
     },
     "engineering/communication/caveman-compress": {
       "source": "https://github.com/JuliusBrussee/caveman/skills/caveman-compress",
       "type": "github-subdir",
       "group": "engineering/communication",
-      "installed_at": "2026-10-23T10:02:59.318943369+08:00",
+      "installed_at": "2026-10-26T09:50:34.651195448+08:00",
       "repo_url": "https://github.com/JuliusBrussee/caveman.git",
       "subdir": "skills/caveman-compress",
-      "version": "bad48a0",
-      "tree_hash": "dc37fdb3577867cb7086b79b505f12a9cbd60144",
-      "commit": "bad48a0e1df55e05e3f52249afa35ecc1909ee76",
+      "version": "9b68f7e",
+      "tree_hash": "e1cfe848bfbd120ceb42b2253542fce34a3e5a77",
+      "commit": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
       "file_hashes": {
-        "README.md": "sha256:37044ef01a2eb10e35af93b9152315743aa457e165686cf5539706c74651b196",
-        "SECURITY.md": "sha256:3cb0d4b03a86d3eb2dd9efb4af7dd80836200b4d3262c3ced955573468794359",
+        "README.md": "sha256:896a03bc3f2c3220aecab1892a611ec5edefaab047e8a39c498ce8c0197efa8e",
+        "SECURITY.md": "sha256:4586c95df9227f3f1d7efdced361197aa8ad7ed33056c78a789ce42f10287bb0",
         "SKILL.md": "sha256:dd5388f085316f9f6a8b34ad906441023033596f8ac1d63b81fb20e8d3f50283",
         "scripts/__init__.py": "sha256:429c3e1c5cc5b9705f28d77f303c728304ae68693913ad3d5ce9b5a44c8ee40f",
         "scripts/__main__.py": "sha256:6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
         "scripts/benchmark.py": "sha256:6ff5098db623154161503595e3ef513516d1d47bed7c264c7e0378581945767b",
-        "scripts/cli.py": "sha256:04d615a66dbf204e3a883b53706320c0c48e0a4c717b0516d41f647a7cfafeb2",
-        "scripts/compress.py": "sha256:bdef644c8654b045d6c092dea96fc41bbb8d85b274218f3f6868cb2847480279",
+        "scripts/cli.py": "sha256:da00e6e790232ff470761ab88749f42f753b42630c9b46360e3c56166c5355e9",
+        "scripts/compress.py": "sha256:c150739658059f532262e1e1fd428e6e862de1b464ac8474a4d5e02b076fd70e",
         "scripts/detect.py": "sha256:8dbdce1df5b6ccb049cd2c84b16f3409ac5551abb9fbc07ddd1616393b78b8f5",
-        "scripts/validate.py": "sha256:f850fc6767c2be7731fb5817cbbf9f52792463c78e369060ea442a06fc44c75a"
+        "scripts/validate.py": "sha256:c80a080825b2f65da13704e605892fd29f4b635e84f3b136b4702d0a03ed1eea",
+        "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc"
       }
     },
     "engineering/communication/caveman-help": {
       "source": "https://github.com/JuliusBrussee/caveman/skills/caveman-help",
       "type": "github-subdir",
       "group": "engineering/communication",
-      "installed_at": "2026-10-23T10:03:01.730770908+08:00",
+      "installed_at": "2026-10-26T09:50:36.76111101+08:00",
       "repo_url": "https://github.com/JuliusBrussee/caveman.git",
       "subdir": "skills/caveman-help",
-      "version": "bad48a0",
+      "version": "9b68f7e",
       "tree_hash": "f017cd6f707954e2a351d78389432a8322281224",
-      "commit": "bad48a0e1df55e05e3f52249afa35ecc1909ee76",
+      "commit": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
       "file_hashes": {
         "README.md": "sha256:b88d5e36dfab3a681f52d6b4bfcdbe188aebd2ef9decf7f58b025a75867810e3",
-        "SKILL.md": "sha256:0bf9ee3fc8a9258b2d5f6b8bf24ac21f0bf2e4b9b4641dbc426b74f18186f81d"
+        "SKILL.md": "sha256:0bf9ee3fc8a9258b2d5f6b8bf24ac21f0bf2e4b9b4641dbc426b74f18186f81d",
+        "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc"
       }
     },
     "engineering/communication/caveman-review": {
       "source": "https://github.com/JuliusBrussee/caveman/skills/caveman-review",
       "type": "github-subdir",
       "group": "engineering/communication",
-      "installed_at": "2026-10-23T10:03:03.934593139+08:00",
+      "installed_at": "2026-10-26T09:50:38.816413386+08:00",
       "repo_url": "https://github.com/JuliusBrussee/caveman.git",
       "subdir": "skills/caveman-review",
-      "version": "bad48a0",
+      "version": "9b68f7e",
       "tree_hash": "515d07fbd383fb9a15ad94647d133f681dc56197",
-      "commit": "bad48a0e1df55e05e3f52249afa35ecc1909ee76",
+      "commit": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
       "file_hashes": {
         "README.md": "sha256:a06403b2722a069a9a2b0011772ae73296e68b4e46ace2f4b42b4ea546052b64",
-        "SKILL.md": "sha256:599330563f19b5c59c3efddffcd7e8d9098b74c29817ab422ccd3253b103fcb8"
+        "SKILL.md": "sha256:599330563f19b5c59c3efddffcd7e8d9098b74c29817ab422ccd3253b103fcb8",
+        "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc"
       }
     },
     "engineering/communication/caveman-stats": {
       "source": "https://github.com/JuliusBrussee/caveman/skills/caveman-stats",
       "type": "github-subdir",
       "group": "engineering/communication",
-      "installed_at": "2026-10-23T10:03:06.153989723+08:00",
+      "installed_at": "2026-10-26T09:50:41.014298961+08:00",
       "repo_url": "https://github.com/JuliusBrussee/caveman.git",
       "subdir": "skills/caveman-stats",
-      "version": "bad48a0",
+      "version": "9b68f7e",
       "tree_hash": "c7b80bfb2ad324f99f87e0f16a81aca38c5d7257",
-      "commit": "bad48a0e1df55e05e3f52249afa35ecc1909ee76",
+      "commit": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
       "file_hashes": {
         "README.md": "sha256:a6d778cf6dd8382b7c27695aa57e5d2d70e93c5b326347f6c17162f56cddbfd6",
-        "SKILL.md": "sha256:4632f1611a56483df7851a0dabcc1e0c1952393cd8f5d08ddeda17f81a4e1e50"
+        "SKILL.md": "sha256:4632f1611a56483df7851a0dabcc1e0c1952393cd8f5d08ddeda17f81a4e1e50",
+        "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc"
       }
     },
     "engineering/ponytail/ponytail": {
       "source": "https://github.com/dietrichgebert/ponytail/skills/ponytail",
       "type": "github-subdir",
       "group": "engineering/ponytail",
-      "installed_at": "2026-10-23T10:04:39.285868204+08:00",
+      "installed_at": "2026-10-26T09:52:13.896545444+08:00",
       "repo_url": "https://github.com/dietrichgebert/ponytail.git",
       "subdir": "skills/ponytail",
       "version": "09c434a",
       "tree_hash": "e8d3fa76e7ff9223a784dbd4bcfc9ff46b3fa55d",
       "commit": "09c434ab73ca43761c5d8b0c5d341926c2fba710",
       "file_hashes": {
-        "SKILL.md": "sha256:9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509"
+        "SKILL.md": "sha256:9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+        "LICENSE": "sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab"
       }
     },
     "engineering/ponytail/ponytail-audit": {
       "source": "https://github.com/dietrichgebert/ponytail/skills/ponytail-audit",
       "type": "github-subdir",
       "group": "engineering/ponytail",
-      "installed_at": "2026-10-23T10:04:41.12192691+08:00",
+      "installed_at": "2026-10-26T09:52:15.602246482+08:00",
       "repo_url": "https://github.com/dietrichgebert/ponytail.git",
       "subdir": "skills/ponytail-audit",
       "version": "09c434a",
       "tree_hash": "0c1468092a2b011b7acd369becea098f0c17f1c0",
       "commit": "09c434ab73ca43761c5d8b0c5d341926c2fba710",
       "file_hashes": {
-        "SKILL.md": "sha256:2b3223a02c386d1263e1b08343cb8eb3a53e444cdafb1d79e26c8ec2a8fcad28"
+        "SKILL.md": "sha256:2b3223a02c386d1263e1b08343cb8eb3a53e444cdafb1d79e26c8ec2a8fcad28",
+        "LICENSE": "sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab"
       }
     },
     "engineering/ponytail/ponytail-debt": {
       "source": "https://github.com/dietrichgebert/ponytail/skills/ponytail-debt",
       "type": "github-subdir",
       "group": "engineering/ponytail",
-      "installed_at": "2026-10-23T10:04:42.978088002+08:00",
+      "installed_at": "2026-10-26T09:52:17.306675768+08:00",
       "repo_url": "https://github.com/dietrichgebert/ponytail.git",
       "subdir": "skills/ponytail-debt",
       "version": "09c434a",
       "tree_hash": "16c3b7953629510afa8f061f0fefa61a104e3020",
       "commit": "09c434ab73ca43761c5d8b0c5d341926c2fba710",
       "file_hashes": {
-        "SKILL.md": "sha256:b5ec2762f6ba8c4af9ea7173aa6c9f91b88655a25e43f9de0264f6ce8722b25f"
+        "SKILL.md": "sha256:b5ec2762f6ba8c4af9ea7173aa6c9f91b88655a25e43f9de0264f6ce8722b25f",
+        "LICENSE": "sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab"
       }
     },
     "engineering/ponytail/ponytail-gain": {
       "source": "https://github.com/dietrichgebert/ponytail/skills/ponytail-gain",
       "type": "github-subdir",
       "group": "engineering/ponytail",
-      "installed_at": "2026-10-23T10:04:44.821288863+08:00",
+      "installed_at": "2026-10-26T09:52:18.942664012+08:00",
       "repo_url": "https://github.com/dietrichgebert/ponytail.git",
       "subdir": "skills/ponytail-gain",
       "version": "09c434a",
       "tree_hash": "c41e9e90173ddc6844c0bc44a89ba739534e06b0",
       "commit": "09c434ab73ca43761c5d8b0c5d341926c2fba710",
       "file_hashes": {
-        "SKILL.md": "sha256:231034a896d6762e4b5c8468287083422c56b499119976ec9f76821f7d083090"
+        "SKILL.md": "sha256:231034a896d6762e4b5c8468287083422c56b499119976ec9f76821f7d083090",
+        "LICENSE": "sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab"
       }
     },
     "engineering/ponytail/ponytail-help": {
       "source": "https://github.com/dietrichgebert/ponytail/skills/ponytail-help",
       "type": "github-subdir",
       "group": "engineering/ponytail",
-      "installed_at": "2026-10-23T10:04:46.681373576+08:00",
+      "installed_at": "2026-10-26T09:52:20.591374317+08:00",
       "repo_url": "https://github.com/dietrichgebert/ponytail.git",
       "subdir": "skills/ponytail-help",
       "version": "09c434a",
       "tree_hash": "f293d9e0ecff5da72cb4accf8a9e4717892cf0ad",
       "commit": "09c434ab73ca43761c5d8b0c5d341926c2fba710",
       "file_hashes": {
-        "SKILL.md": "sha256:86ab0ce0af70cbeeeef499d5c884873b393f87f86401dcc45553662ce2c1eff9"
+        "SKILL.md": "sha256:86ab0ce0af70cbeeeef499d5c884873b393f87f86401dcc45553662ce2c1eff9",
+        "LICENSE": "sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab"
       }
     },
     "engineering/ponytail/ponytail-review": {
       "source": "https://github.com/dietrichgebert/ponytail/skills/ponytail-review",
       "type": "github-subdir",
       "group": "engineering/ponytail",
-      "installed_at": "2026-10-23T10:04:48.560621+08:00",
+      "installed_at": "2026-10-26T09:52:22.253817727+08:00",
       "repo_url": "https://github.com/dietrichgebert/ponytail.git",
       "subdir": "skills/ponytail-review",
       "version": "09c434a",
       "tree_hash": "8ad8430c42a6f8cd18758dddb70cfee399725de6",
       "commit": "09c434ab73ca43761c5d8b0c5d341926c2fba710",
       "file_hashes": {
-        "SKILL.md": "sha256:33fe4ebe22a460924e5d4a261e223df22e409cc94ab76182bee9fb91a3ef022e"
+        "SKILL.md": "sha256:33fe4ebe22a460924e5d4a261e223df22e409cc94ab76182bee9fb91a3ef022e",
+        "LICENSE": "sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab"
       }
     },
     "engineering/practices/full-output-enforcement": {
@@ -495,112 +538,120 @@
       "source": "https://github.com/greensock/gsap-skills/skills/gsap-core",
       "type": "github-subdir",
       "group": "frontend/animation",
-      "installed_at": "2026-10-23T10:03:35.473260009+08:00",
+      "installed_at": "2026-10-26T09:51:07.975898407+08:00",
       "repo_url": "https://github.com/greensock/gsap-skills.git",
       "subdir": "skills/gsap-core",
       "version": "aed9cfd",
       "tree_hash": "135754edd728103e329a8df8b471b197375b370e",
       "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
       "file_hashes": {
-        "SKILL.md": "sha256:3887b47e050ab5afbe2a9a820f23d39fa02ab785e06a343be44c6f91d84d12b3"
+        "SKILL.md": "sha256:3887b47e050ab5afbe2a9a820f23d39fa02ab785e06a343be44c6f91d84d12b3",
+        "LICENSE": "sha256:51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
       }
     },
     "frontend/animation/gsap-frameworks": {
       "source": "https://github.com/greensock/gsap-skills/skills/gsap-frameworks",
       "type": "github-subdir",
       "group": "frontend/animation",
-      "installed_at": "2026-10-23T10:03:37.314396197+08:00",
+      "installed_at": "2026-10-26T09:51:09.961412355+08:00",
       "repo_url": "https://github.com/greensock/gsap-skills.git",
       "subdir": "skills/gsap-frameworks",
       "version": "aed9cfd",
       "tree_hash": "5b086fa623be801882128fa16b2a9b446d193029",
       "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
       "file_hashes": {
-        "SKILL.md": "sha256:842d9d3659ec3ddc8abbdc524708f8facf81f468ac25d0577f48c759c4fa31e6"
+        "SKILL.md": "sha256:842d9d3659ec3ddc8abbdc524708f8facf81f468ac25d0577f48c759c4fa31e6",
+        "LICENSE": "sha256:51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
       }
     },
     "frontend/animation/gsap-performance": {
       "source": "https://github.com/greensock/gsap-skills/skills/gsap-performance",
       "type": "github-subdir",
       "group": "frontend/animation",
-      "installed_at": "2026-10-23T10:03:39.146366818+08:00",
+      "installed_at": "2026-10-26T09:51:11.946691452+08:00",
       "repo_url": "https://github.com/greensock/gsap-skills.git",
       "subdir": "skills/gsap-performance",
       "version": "aed9cfd",
       "tree_hash": "34dec2f051872f8d02df06de97450e448bac9c5e",
       "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
       "file_hashes": {
-        "SKILL.md": "sha256:cb5408d6fba707aabcbfe3320317a14c1f8fca6070074e5261047930f50d441e"
+        "SKILL.md": "sha256:cb5408d6fba707aabcbfe3320317a14c1f8fca6070074e5261047930f50d441e",
+        "LICENSE": "sha256:51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
       }
     },
     "frontend/animation/gsap-plugins": {
       "source": "https://github.com/greensock/gsap-skills/skills/gsap-plugins",
       "type": "github-subdir",
       "group": "frontend/animation",
-      "installed_at": "2026-10-23T10:03:40.964540095+08:00",
+      "installed_at": "2026-10-26T09:51:13.928439782+08:00",
       "repo_url": "https://github.com/greensock/gsap-skills.git",
       "subdir": "skills/gsap-plugins",
       "version": "aed9cfd",
       "tree_hash": "e31ccbdb75cf41f0e7df0fec567f6e07956eaca9",
       "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
       "file_hashes": {
-        "SKILL.md": "sha256:5838b856c74c07fbc9fa99b6dfd1eee34ea554c3e530c30e0d58014b707d70a4"
+        "SKILL.md": "sha256:5838b856c74c07fbc9fa99b6dfd1eee34ea554c3e530c30e0d58014b707d70a4",
+        "LICENSE": "sha256:51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
       }
     },
     "frontend/animation/gsap-react": {
       "source": "https://github.com/greensock/gsap-skills/skills/gsap-react",
       "type": "github-subdir",
       "group": "frontend/animation",
-      "installed_at": "2026-10-23T10:03:42.781448702+08:00",
+      "installed_at": "2026-10-26T09:51:15.886842519+08:00",
       "repo_url": "https://github.com/greensock/gsap-skills.git",
       "subdir": "skills/gsap-react",
       "version": "aed9cfd",
       "tree_hash": "ac01a338b96fddbc6cf65a89858d2e6068887b39",
       "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
       "file_hashes": {
-        "SKILL.md": "sha256:88e2a5312b45e8cc7b3c496637ff5bc9af2ae9c925b555c8b235b34cbc989d74"
+        "SKILL.md": "sha256:88e2a5312b45e8cc7b3c496637ff5bc9af2ae9c925b555c8b235b34cbc989d74",
+        "LICENSE": "sha256:51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
       }
     },
     "frontend/animation/gsap-scrolltrigger": {
       "source": "https://github.com/greensock/gsap-skills/skills/gsap-scrolltrigger",
       "type": "github-subdir",
       "group": "frontend/animation",
-      "installed_at": "2026-10-23T10:03:44.619218233+08:00",
+      "installed_at": "2026-10-26T09:51:17.870764125+08:00",
       "repo_url": "https://github.com/greensock/gsap-skills.git",
       "subdir": "skills/gsap-scrolltrigger",
       "version": "aed9cfd",
       "tree_hash": "7838f515e05bfab0a79dd63368a409ddc7d76ee6",
       "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
       "file_hashes": {
-        "SKILL.md": "sha256:9351b6666a4749c0740406ea363aaccb99a087ff45cc5e8b99a0f367facf3ef4"
+        "SKILL.md": "sha256:9351b6666a4749c0740406ea363aaccb99a087ff45cc5e8b99a0f367facf3ef4",
+        "LICENSE": "sha256:51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
       }
     },
     "frontend/animation/gsap-timeline": {
       "source": "https://github.com/greensock/gsap-skills/skills/gsap-timeline",
       "type": "github-subdir",
       "group": "frontend/animation",
-      "installed_at": "2026-10-23T10:03:46.38775533+08:00",
+      "installed_at": "2026-10-26T09:51:19.806824553+08:00",
       "repo_url": "https://github.com/greensock/gsap-skills.git",
       "subdir": "skills/gsap-timeline",
       "version": "aed9cfd",
       "tree_hash": "37eb5d623c3e14367864d57160acb64f13950994",
       "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
       "file_hashes": {
-        "SKILL.md": "sha256:1a8b0f39cc4be3ed3d834b89672e4ae2f151b901dc3450bebf10bbc45379fe02"
+        "SKILL.md": "sha256:1a8b0f39cc4be3ed3d834b89672e4ae2f151b901dc3450bebf10bbc45379fe02",
+        "LICENSE": "sha256:51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
       }
     },
     "frontend/animation/gsap-utils": {
       "source": "https://github.com/greensock/gsap-skills/skills/gsap-utils",
       "type": "github-subdir",
       "group": "frontend/animation",
-      "installed_at": "2026-10-23T10:03:48.204178121+08:00",
+      "installed_at": "2026-10-26T09:51:21.769937292+08:00",
       "repo_url": "https://github.com/greensock/gsap-skills.git",
       "subdir": "skills/gsap-utils",
       "version": "aed9cfd",
       "tree_hash": "3f7aa617dd2dc7ebf21f30349b9c7b6d8640d789",
       "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
       "file_hashes": {
-        "SKILL.md": "sha256:1927bcc4ea95b38203404ad5ea1d060b15c4a886c65ae53e885ff1793aabe0ba"
+        "SKILL.md": "sha256:1927bcc4ea95b38203404ad5ea1d060b15c4a886c65ae53e885ff1793aabe0ba",
+        "LICENSE": "sha256:51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
       }
     },
     "frontend/design/brandkit": {
@@ -622,21 +673,21 @@
       "source": "https://github.com/Leonxlnx/taste-skill/skills/taste-skill",
       "type": "github-subdir",
       "group": "frontend/design",
-      "installed_at": "2026-10-23T10:03:18.62534852+08:00",
+      "installed_at": "2026-10-26T09:50:53.067185895+08:00",
       "repo_url": "https://github.com/Leonxlnx/taste-skill.git",
       "subdir": "skills/taste-skill",
-      "version": "6010f91",
-      "tree_hash": "2a22452297d559ea5ad97c178879d30ee3ec8022",
-      "commit": "6010f91a9935f1c167dfc500fb1a475681892e6b",
+      "version": "12af471",
+      "tree_hash": "844f3cf223d25a29e75f7965d095a093938282df",
+      "commit": "12af471f627f866411b4bd785b19646d3672784c",
       "file_hashes": {
         "README.md": "sha256:5e33fd716b3e1ffaca9340f645d44c193f9b446107fa67f0cce498d33025672c",
-        "SKILL.md": "sha256:d955dae4ba8ab2d994f4bb06b4bf412a1d9875433a8597939c391f4bae91dd7a",
+        "SKILL.md": "sha256:3435ed963b15a1b6447746ec8844ab2cd38d8d2e8ead3451937f42df01e408c4",
         "assets/app.css": "sha256:16518c3a999fb81b2698137f1f743128c189272e8b1d411c4b02598c6755b67f",
         "assets/base.css": "sha256:aa6ea21613c79e06e06dea3d33200c78590c89b0346bb976ec07947bb45ceafa",
         "assets/base.js": "sha256:8d50416125596b84c0083d5d5ffba09add57db4b06cbf0eedac2d4999b7653bc",
-        "assets/charts.js": "sha256:89071120bd09eb276d9e568bab433ed035ea8b3a1b72750a1fa204a63e3d4ab4",
+        "assets/charts.js": "sha256:a7e916594729576b7c7e37048a68508a3243fe8fbc9654775cd245232e9f8100",
         "assets/scenes/stage.css": "sha256:b5c587dac45ac6fcc34ae7cb4aa2b3e43797b2ef5d71fd32b48483bda3fca3e0",
-        "assets/scenes/stage.js": "sha256:3012ade75e01a9c0c81b5835a60e9ade965ed310cd58d85a7ad10e4ed4a1ad16",
+        "assets/scenes/stage.js": "sha256:9ce782a94406e6a230c49ca5f87e56aff9d436da3f56416b1659421f8976bc2b",
         "evals/evals.json": "sha256:df0ee2a248cd5445c0e1600eb095dc0d43dd312f5b4bb4316a78471ae0d22a74",
         "library/app.json": "sha256:3678ccbe1e8d05feff6d4f07fa16a0d610aefeea5e697e842a876713ba763cf5",
         "library/directions.json": "sha256:d71e3824af33a92d9e1ca543e17f80baa5b7a30c815df5125cfe3300a14892c1",
@@ -646,7 +697,7 @@
         "library/photos.json": "sha256:8fc3b76bca90f44675bd99d99bb4ce95b0756c6c5d4141b7e917d11d90e61520",
         "library/sections.json": "sha256:7c2c8a470a22501176948661f803434db8c542a511281752c717252de80c1ad8",
         "library/sites.json": "sha256:a2bc4d0cff8ebff481f0dfd4879c106d5e1e16cb3122f9ab3702184a5e1f3502",
-        "library/type.json": "sha256:01a36c53c4398f48ff945b0f31a256281c1c0c1075729747c11bec70867b6232",
+        "library/type.json": "sha256:dbabf41a468775cf6cc5ea5f3c898b0663293822e167b72b02feba1ef03ebf37",
         "references/app-screens.md": "sha256:55e937ec30de605b53a11310b446f328a3ce7403de24fff008920a00be1a5ed4",
         "references/colour.md": "sha256:6556bcc7eed48b7bc2d0d281c28bf57c1b75e94d7ca0bde49f5d9df8c6a09351",
         "references/copy.md": "sha256:676edbe75d5f3cfd8a793010ea9f730525ae074b231a674c2426264d3398262e",
@@ -660,13 +711,15 @@
         "references/type.md": "sha256:6353ff1d0ce2f9913628c88fbcb7dad3cc3877e61196848bce99e33a17d20611",
         "scripts/assets.mjs": "sha256:b4b4b99b5634735f5a0b4213169cda5240ee6bbed8ed8042ad1bcf2b6607c1fa",
         "scripts/draw.mjs": "sha256:6c2047d207d2400d3b099956dfe2ac306203b614246e66bc8760212a7f797dbf",
-        "scripts/inspect.mjs": "sha256:9482c546288d4d5c738a915905959e99394551ec27bc202ed443af12a02bd1f7",
+        "scripts/inspect.mjs": "sha256:c0d7366f789b3f594787b37a525d1d7096104a499aac8a97ae04b405046cf02c",
         "scripts/lib/app-draw.mjs": "sha256:aa0802d341d19b53ec14ec21746e428be49a8ec3ed7b30253194105fc18a8df6",
         "scripts/lib/cdp.mjs": "sha256:320fb75c6454a97b88458e5c33559a1188042aa0041bd5eff53455900236c88a",
-        "scripts/lib/probe.mjs": "sha256:c14fd0bed7727855a1f3fcf5ade945fba97f314562fd7430354168b2da25433b",
-        "scripts/lib/rules.mjs": "sha256:5de058543b3bd6f3dd2f85ff1c1e5e1f91918ba9f4454e7ee0b8934c607982f9",
+        "scripts/lib/inspection-files.mjs": "sha256:5635c0d5fbe0f5bd012e58534bcd554ff7440a4e5c724a61a61c476c7f42e918",
+        "scripts/lib/probe.mjs": "sha256:a5a17df891e438f55f196d8233601c3c79c873755f442c1ac5c3568de4e6bb48",
+        "scripts/lib/rules.mjs": "sha256:8244aa9f53e77a59a562410310414e6b1a0f0cf002ce8f5aa792740b7f0149bf",
         "scripts/lint.mjs": "sha256:05f2fae2f56fc051b539cdbacb43a6f78fbbfb9644bb74aa11be472ff12dcaf5",
-        "scripts/scenes.mjs": "sha256:234ec582e2b841457c33033feeeba8535f9ac285495a74d08dc533a1566c90d5"
+        "scripts/scenes.mjs": "sha256:234ec582e2b841457c33033feeeba8535f9ac285495a74d08dc533a1566c90d5",
+        "LICENSE": "sha256:4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df"
       }
     },
     "frontend/design/design-taste-frontend-v1": {
@@ -824,7 +877,7 @@
       "source": "https://github.com/cloudflare/skills/skills/agents-sdk",
       "type": "github-subdir",
       "group": "platforms/cloudflare",
-      "installed_at": "2026-10-23T10:02:44.707410638+08:00",
+      "installed_at": "2026-10-26T09:50:20.774457191+08:00",
       "repo_url": "https://github.com/cloudflare/skills.git",
       "subdir": "skills/agents-sdk",
       "version": "86505e4",
@@ -850,14 +903,15 @@
         "references/think.md": "sha256:9ad3c294f7feef292cdbe6ece0ac916054e4604af00e91fd02a4216fc4ad9df5",
         "references/voice.md": "sha256:ef23a2e20cdce96f606008f29d2d77145e04b0c73491505e5d971ec130bbe05f",
         "references/webhooks-push.md": "sha256:0ec967c03a5701d04505b1d1e47d056dcaf30c8326299a014b3e3e84ed4ed22f",
-        "references/workflows.md": "sha256:0cdf5b5fd935f0986c8c1b61306e8294bfe9b710ca856428cfb45296ab181aec"
+        "references/workflows.md": "sha256:0cdf5b5fd935f0986c8c1b61306e8294bfe9b710ca856428cfb45296ab181aec",
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
       }
     },
     "platforms/cloudflare/cloudflare": {
       "source": "https://github.com/cloudflare/skills/skills/cloudflare",
       "type": "github-subdir",
       "group": "platforms/cloudflare",
-      "installed_at": "2026-10-23T10:03:08.55975711+08:00",
+      "installed_at": "2026-10-26T09:50:43.34282684+08:00",
       "repo_url": "https://github.com/cloudflare/skills.git",
       "subdir": "skills/cloudflare",
       "version": "86505e4",
@@ -1002,14 +1056,15 @@
         "references/workflows/api.md": "sha256:322efb2052b95557a4735bb3418d584e003ce989ffabc6385dc294d2709603f7",
         "references/workflows/configuration.md": "sha256:297b59fc474f885a6c313212bc22b3485642495dced1ab4919da57c6223a2563",
         "references/workflows/gotchas.md": "sha256:178152af4c810ec7104e4459bc883b0730c06de213b25ae86b8bcd06c7259f1a",
-        "references/workflows/patterns.md": "sha256:91ea4976873dc1737173f23762b433e6fdbd3ed8ab989189490325eaeb66815f"
+        "references/workflows/patterns.md": "sha256:91ea4976873dc1737173f23762b433e6fdbd3ed8ab989189490325eaeb66815f",
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
       }
     },
     "platforms/cloudflare/cloudflare-email-service": {
       "source": "https://github.com/cloudflare/skills/skills/cloudflare-email-service",
       "type": "github-subdir",
       "group": "platforms/cloudflare",
-      "installed_at": "2026-10-23T10:03:10.401722535+08:00",
+      "installed_at": "2026-10-26T09:50:45.075335938+08:00",
       "repo_url": "https://github.com/cloudflare/skills.git",
       "subdir": "skills/cloudflare-email-service",
       "version": "86505e4",
@@ -1021,42 +1076,45 @@
         "references/deliverability.md": "sha256:16fac60424f90fdeeb2081eb844e79b0f3f535202778b0a5b0b1c06691eb233a",
         "references/rest-api.md": "sha256:b3c512d0e76a30dd51c6f131488c438cd3975aa0f14f42bad00ef2d442721083",
         "references/routing.md": "sha256:22e42f3b60a4c256e79c865c2c8fb0512e656e95b2b9ee206d5e7f18d9de92ec",
-        "references/sending.md": "sha256:313e75e8ec59eb428b443d284ee6e74631e8c2e0b585ee64f2e4a1c7612e4207"
+        "references/sending.md": "sha256:313e75e8ec59eb428b443d284ee6e74631e8c2e0b585ee64f2e4a1c7612e4207",
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
       }
     },
     "platforms/cloudflare/cloudflare-one": {
       "source": "https://github.com/cloudflare/skills/skills/cloudflare-one",
       "type": "github-subdir",
       "group": "platforms/cloudflare",
-      "installed_at": "2026-10-23T10:03:12.253528078+08:00",
+      "installed_at": "2026-10-26T09:50:46.81103884+08:00",
       "repo_url": "https://github.com/cloudflare/skills.git",
       "subdir": "skills/cloudflare-one",
       "version": "86505e4",
       "tree_hash": "d74021a79642a4594ee116249cefd1a04b3ad5a1",
       "commit": "86505e44f87d801aa1864a3c4109e9a8ae5c409f",
       "file_hashes": {
-        "SKILL.md": "sha256:78c0540861f0c8f5825f7e871a6e8ebfaae0b2b5a8055ab5cfd18038b2f59b4d"
+        "SKILL.md": "sha256:78c0540861f0c8f5825f7e871a6e8ebfaae0b2b5a8055ab5cfd18038b2f59b4d",
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
       }
     },
     "platforms/cloudflare/cloudflare-one-migrations": {
       "source": "https://github.com/cloudflare/skills/skills/cloudflare-one-migrations",
       "type": "github-subdir",
       "group": "platforms/cloudflare",
-      "installed_at": "2026-10-23T10:03:14.12540179+08:00",
+      "installed_at": "2026-10-26T09:50:48.513608836+08:00",
       "repo_url": "https://github.com/cloudflare/skills.git",
       "subdir": "skills/cloudflare-one-migrations",
       "version": "86505e4",
       "tree_hash": "631ae2d9945516f5ebe5cf6bd9a84b7e6c6bae2d",
       "commit": "86505e44f87d801aa1864a3c4109e9a8ae5c409f",
       "file_hashes": {
-        "SKILL.md": "sha256:d09dd780eeaf28f5aad17b0c2aec2bacd8b7d6cbd07919d24a2092982cab77db"
+        "SKILL.md": "sha256:d09dd780eeaf28f5aad17b0c2aec2bacd8b7d6cbd07919d24a2092982cab77db",
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
       }
     },
     "platforms/cloudflare/durable-objects": {
       "source": "https://github.com/cloudflare/skills/skills/durable-objects",
       "type": "github-subdir",
       "group": "platforms/cloudflare",
-      "installed_at": "2026-10-23T10:03:25.071562377+08:00",
+      "installed_at": "2026-10-26T09:50:58.647127577+08:00",
       "repo_url": "https://github.com/cloudflare/skills.git",
       "subdir": "skills/durable-objects",
       "version": "86505e4",
@@ -1066,14 +1124,15 @@
         "SKILL.md": "sha256:2468c1795f439f494f076eb13a2202a3c4e579e71e6e2ed98b4d1f5ce62fef1b",
         "references/rules.md": "sha256:8ec51f1270d6014763139236c3fb9f3a21a3bed4054c99b101f392eb5cb363bf",
         "references/testing.md": "sha256:1a99e6a2e1bd7f2fa34573b07ad036e3c2ddcf97df6a42926d737eb2d87b3168",
-        "references/workers.md": "sha256:3149c3ee371b5dbf3a84dac7d5bb42c4c6553762480741f6d2808e4ca20fd932"
+        "references/workers.md": "sha256:3149c3ee371b5dbf3a84dac7d5bb42c4c6553762480741f6d2808e4ca20fd932",
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
       }
     },
     "platforms/cloudflare/turnstile-spin": {
       "source": "https://github.com/cloudflare/skills/skills/turnstile-spin",
       "type": "github-subdir",
       "group": "platforms/cloudflare",
-      "installed_at": "2026-10-23T10:04:59.357311423+08:00",
+      "installed_at": "2026-10-26T09:52:32.100833266+08:00",
       "repo_url": "https://github.com/cloudflare/skills.git",
       "subdir": "skills/turnstile-spin",
       "version": "86505e4",
@@ -1093,14 +1152,15 @@
         "scripts/validate.sh": "sha256:45af59068104650ac8b247cf2059d985fa17960d9c2f3d867287fc296771de81",
         "scripts/widget-create.sh": "sha256:ebc3ef13ef99f4f6f93400ce66ffc3848c1913aac0cb0876470c6378cf1d9fed",
         "tests/test_persist_skill.py": "sha256:4f056e24454c166c289edac2dc07fb46032bb2b091a8f4cc08f7264be3bdb756",
-        "tests/validation.md": "sha256:6c6be1c540997fd1d56973bd11dff92856c4256090886bfe9a385e51058fca53"
+        "tests/validation.md": "sha256:6c6be1c540997fd1d56973bd11dff92856c4256090886bfe9a385e51058fca53",
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
       }
     },
     "platforms/cloudflare/workers-best-practices": {
       "source": "https://github.com/cloudflare/skills/skills/workers-best-practices",
       "type": "github-subdir",
       "group": "platforms/cloudflare",
-      "installed_at": "2026-10-23T10:05:03.039027562+08:00",
+      "installed_at": "2026-10-26T09:52:35.475699872+08:00",
       "repo_url": "https://github.com/cloudflare/skills.git",
       "subdir": "skills/workers-best-practices",
       "version": "86505e4",
@@ -1110,21 +1170,23 @@
         "SKILL.md": "sha256:039c2a70aac53e00da20adc3d527bd3fc9b727be90c28b94c81c5e10092339ef",
         "references/configuration.md": "sha256:cdb5c9cd5168231373523332c0e7a5cf8811dc244c48298823e3ccc5eb7157c1",
         "references/platform-apis.md": "sha256:9ca9f5a7a82f92de45d310f5e2ee05aa464ddb7a63a737529caa17fff3660f28",
-        "references/runtime-patterns.md": "sha256:704ce8d4ff62c7655eb1d15f804ad566ed2012d11c2086e0d94bd3addb4d2c07"
+        "references/runtime-patterns.md": "sha256:704ce8d4ff62c7655eb1d15f804ad566ed2012d11c2086e0d94bd3addb4d2c07",
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
       }
     },
     "platforms/cloudflare/wrangler": {
       "source": "https://github.com/cloudflare/skills/skills/wrangler",
       "type": "github-subdir",
       "group": "platforms/cloudflare",
-      "installed_at": "2026-10-23T10:05:04.864409939+08:00",
+      "installed_at": "2026-10-26T09:52:37.154845948+08:00",
       "repo_url": "https://github.com/cloudflare/skills.git",
       "subdir": "skills/wrangler",
       "version": "86505e4",
       "tree_hash": "a6f70b001b36794b778ed888fc372df40d59e6ca",
       "commit": "86505e44f87d801aa1864a3c4109e9a8ae5c409f",
       "file_hashes": {
-        "SKILL.md": "sha256:7884f560509c08ac29ee0d3cfe1b5259855fd6790acf0c5292f4d1c54db7c191"
+        "SKILL.md": "sha256:7884f560509c08ac29ee0d3cfe1b5259855fd6790acf0c5292f4d1c54db7c191",
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
       }
     }
   },

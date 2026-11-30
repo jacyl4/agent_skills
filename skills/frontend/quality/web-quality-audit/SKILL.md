@@ -163,6 +163,6 @@ When performing an audit, structure findings as:
 ## References
 
 For detailed guidelines on specific areas:
-- [Core Web Vitals](../core-web-vitals/SKILL.md)
-- [Accessibility](../accessibility/SKILL.md)
-- [Best Practices](../best-practices/SKILL.md)
+- The `core-web-vitals` skill
+- The `accessibility` skill
+- The `best-practices` skill

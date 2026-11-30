@@ -2,7 +2,7 @@
 
 本仓库的 `skills/` 是自维护 Skills 的唯一内容主源；仓库根仅负责 Git 和工程维护。GitLab 管版本，Skillshare 管本机发现、展示和分发；不要再在各 Agent 目录中维护独立副本。
 
-当前主源为 **126项不重名技能**：原有68项，加上本轮从各Agent本地归集的58项。已消除OfficeCLI的11份嵌套重复；正文与附件按来源校验。详见[归集记录](docs/skill-collection.md)。
+当前主源为 **104 项不重名技能**。归集时的 126 项包含后续移除的 22 项 Hermes 平台专用技能。详见[归集记录](docs/skill-collection.md)。
 
 | 分类 | 内容 | 数量 |
 |---|---|---:|
@@ -11,7 +11,7 @@
 | documents | OfficeCLI、Morph 与文档专项 | 11 |
 | engineering | 规划、开发、测试、审查与维护 | 38 |
 | frontend | 设计、质量、React、GSAP | 28 |
-| platforms | Cloudflare、Hermes 专项 | 32 |
+| platforms | Cloudflare 专项 | 10 |
 | writing | 中文写作、文档、Hermes SOUL 维护 | 3 |
 
 当前管理入口：**https://fwd.seso.icu:34000/**（内网/VPN，域名需内网解析到网关，systemd持久运行）。[反代与服务运维](docs/skillshare-resident-proxy.md)。
@@ -39,7 +39,7 @@ agent_skills/
 └── .gitignore
 ```
 
-Git 根不变；Skillshare 和 Hermes 仅扫描 `skills/`，不会把 `tooling/` 或 `docs/` 当成技能。`.omx/` 等忽略的运行状态不属于内容目录，保留原有状态，不参与分发。
+Skillshare 从 `skills/` 发现技能。`tooling/`、`docs/` 和 `.omx/` 不参与分发。
 
 ## 维护约定
 
@@ -53,10 +53,10 @@ Git 根不变；Skillshare 和 Hermes 仅扫描 `skills/`，不会把 `tooling/`
 
 ## 验证与同步
 
-需要 Python + PyYAML。此次部署使用已有的 Hermes Python 环境，没有新增 Python 依赖。
+需要安装了 PyYAML 的 Python 3。
 
 ```bash
-PYTHON=/home/jacyl4/.hermes/hermes-agent/.venv/bin/python
+PYTHON=python3
 PYTHONDONTWRITEBYTECODE=1 "$PYTHON" -m unittest discover -s tooling/tests
 PYTHONDONTWRITEBYTECODE=1 "$PYTHON" tooling/scripts/validate_skills.py
 # 默认只预演：校验源、命名、重叠和目标同名冲突
@@ -93,4 +93,4 @@ MCP 现交由 **Magpie** 管理，Skillshare 已撤销原3个定义、4个绑定
 
 [纳管范围、网页安全入口、维护与回退](docs/resource-management.md)。现有域名已追加精确白名单，三项可直接访问；见[域名白名单与维护说明](docs/domain-allowlist.md)。未配置的其他域名及跨站请求仍拒绝。
 
-**当前验收**：50项工具测试通过，8个Target保留；Universal/agy/Hermes直接同步，其他5项经Universal共享读取（网页Skills off仅关闭重复写入）。安全审计仍有CRITICAL/HIGH告警，不等同安全全绿，见[归集与风险记录](docs/skill-collection.md)。
+历史分发验收与安全审计记录见[归集与风险记录](docs/skill-collection.md)。当前目标以 `skillshare target list` 为准。

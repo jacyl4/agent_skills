@@ -9,35 +9,21 @@ description: Work with GitHub Actions CI/CD workflows - read live syntax, monito
 
 ---
 
-## Structural Principle
+## Workflow Runs
 
-**All CI operations go through ci_monitor.cjs.** Never reach for `gh` CLI directly — the script wraps it with observable output.
-
----
-
-## Primary Tool: ci_monitor.cjs
-
-**Path:** `scripts/ci_monitor.cjs`
-
-```bash
-node scripts/ci_monitor.cjs <command>
-```
-
-**Before using any command:**
-- [ ] Run `--help` to discover available arguments
+Use the [GitHub CLI run commands](https://cli.github.com/manual/gh_run). Confirm the repository with `-R OWNER/REPO` when the working directory uses a proxy or has multiple remotes. Run the subcommand with `--help` to check its available arguments.
 
 **Routing Table:**
 
 | When You Need | Command |
 |---------------|---------|
-| List recent runs | `runs [--branch <name>]` |
-| Monitor running workflow | `watch <run-id>` |
-| Fail fast in scripts | `fail-fast <run-id>` |
-| See why run failed | `log-failed <run-id>` |
-| Test pass/fail counts | `test-summary <run-id>` |
-| Check action versions | `check-actions [file]` |
-| Search logs | `grep <run-id> --pattern <regex>` |
-| Wait for deployment | `wait-for <run-id> <job> --keyword <text>` |
+| List recent runs | `gh run list -R OWNER/REPO` with `--branch BRANCH` as needed |
+| Monitor a running workflow | `gh run watch RUN_ID -R OWNER/REPO` |
+| Propagate a failing run to a script | `gh run watch RUN_ID --exit-status -R OWNER/REPO` |
+| See why a run failed | `gh run view RUN_ID --log-failed -R OWNER/REPO` |
+| Get test pass/fail counts | Check the test reporter's summary, log, or uploaded report |
+| Search logs | Read `gh run view RUN_ID --log -R OWNER/REPO` output and match the requested pattern |
+| Wait for deployment evidence | Watch the run, then check the deployment job's conclusion and reported output |
 
 ---
 
@@ -68,7 +54,7 @@ node scripts/ci_monitor.cjs <command>
 
 | What | Where |
 |------|-------|
-| Action versions | `node ci_monitor.cjs check-actions <file>` |
+| Action versions | Read the workflow's `uses` refs and compare them against the corresponding action repository's releases or tags |
 | Node.js LTS | `curl -s https://nodejs.org/dist/index.json \| jq '.[0].version'` |
 
 ---
@@ -80,7 +66,7 @@ node scripts/ci_monitor.cjs <command>
 ```
 BEFORE: [specific state]
 AFTER:  [different state]
-EVIDENCE: [output from ci_monitor.cjs]
+EVIDENCE: [workflow run output or test report]
 ```
 
 ---

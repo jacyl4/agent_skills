@@ -68,7 +68,7 @@ class SyncPreflightTests(unittest.TestCase):
         binary.touch()
         entry = self.base / 'entry'
         entry.symlink_to(binary)
-        with patch.object(module.subprocess, 'check_output', return_value='skillshare v0.25.13\n'):
+        with patch.object(module.subprocess, 'check_output', return_value='skillshare v0.35.0\n'):
             self.assertEqual(module.check_binary(entry, binary), binary)
         with patch.object(module.subprocess, 'check_output', return_value='skillshare v9.0.0\n'):
             with self.assertRaisesRegex(ValueError, 'version'):

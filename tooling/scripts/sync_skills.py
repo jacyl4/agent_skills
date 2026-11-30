@@ -11,18 +11,18 @@ import sys
 
 import yaml
 
-ENTRYPOINT = Path('/usr/local/bin/skillshare')
-PINNED_BINARY = Path('/opt/ai/skillshare/releases/0.25.13/skillshare')
+PINNED_BINARY = Path.home() / '.local/bin/skillshare'
+PINNED_VERSION = 'skillshare v0.35.0'
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
 SOURCE_ROOT = REPOSITORY_ROOT / 'skills'
 
 
-def check_binary(entry: Path = ENTRYPOINT, expected: Path = PINNED_BINARY) -> Path:
+def check_binary(entry: Path = PINNED_BINARY, expected: Path = PINNED_BINARY) -> Path:
     resolved = entry.resolve()
     if resolved != expected or not resolved.is_file():
         raise ValueError(f'unexpected skillshare binary: {resolved}; expected {expected}')
     version = subprocess.check_output([str(resolved), 'version'], text=True).strip()
-    if version != 'skillshare v0.25.13':
+    if version != PINNED_VERSION:
         raise ValueError(f'unreviewed skillshare version: {version}')
     return resolved
 

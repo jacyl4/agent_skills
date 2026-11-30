@@ -349,7 +349,7 @@ Keep references one level deep from SKILL.md. Claude may only partially read nes
 </pitfall>
 
 <pitfall name="windows_paths">
-Always use forward slashes: `scripts/helper.py` (not `scripts\helper.py`)
+Use forward slashes between path components, including on Windows.
 </pitfall>
 
 <pitfall name="missing_required_tags">

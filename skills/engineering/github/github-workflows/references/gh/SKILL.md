@@ -26,10 +26,10 @@ Ensures the GitHub CLI (`gh`) is available and provides correct usage patterns f
 - **Windows**: `winget install GitHub.cli`
 - **Linux (Debian/Ubuntu)**: `apt install gh`
 
-For CI monitoring operations (watching workflow runs, checking statuses, waiting for jobs), use `ci_monitor.cjs`:
+For CI monitoring, use [GitHub CLI run commands](https://cli.github.com/manual/gh_run):
 
 ```bash
-node src/resources/skills/github-workflows/references/gh/scripts/ci_monitor.cjs
+gh run watch RUN_ID --exit-status -R OWNER/REPO
 ```
 
 ---

@@ -68,7 +68,7 @@ a repository under `.claude/skills/`.
   They are placeholders for atmosphere; replace them with the project's own pictures.
 - Pictures found with `assets.mjs` keep their own licences. By default it offers only CC0, public
   domain, CC BY and CC BY-SA, and `--get` records the title, creator, licence and source of every
-  download in `assets/credits.json`. The page must carry the credits (`--credits` prints them).
+  download in the generated `credits.json` file under the output `assets` directory. The page must carry the credits (`--credits` prints them).
 - `assets.mjs --video` finds short clips of the subject's world, takes a 720p-or-smaller rendition,
   refuses files over 25 MB unless `--max-mb` is passed, and saves a poster frame with each clip; how
   to use one on a page (muted loop, poster, stopped under reduced motion) is in

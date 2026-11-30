@@ -52,7 +52,7 @@ Use these to avoid jumping straight to configuration. Ask only the prompts relev
 - TLS inspection: root CA deployment path, certificate-pinned applications, compliance exceptions, and FIPS requirements. Retrieve [TLS decryption](https://developers.cloudflare.com/cloudflare-one/traffic-policies/http-policies/tls-decryption/index.md) docs before enabling.
 - DLP: sensitive data types, channels to inspect, TLS inspection readiness, DLP profiles, payload logging requirements, and false-positive tolerance. Retrieve [DLP](https://developers.cloudflare.com/cloudflare-one/data-loss-prevention/index.md) docs before creating enforcement.
 
-For writing or reviewing Workers invoked by the HTTP Forward action, use the [gateway-workers skill](../gateway-workers/SKILL.md).
+For writing or reviewing Workers invoked by the HTTP Forward action, use the [gateway-workers skill](https://github.com/cloudflare/skills/blob/1a33048817d06df12882cb881dfc754e7039954a/skills/gateway-workers/SKILL.md).
 
 ### CASB, Device Posture, and Risk
 

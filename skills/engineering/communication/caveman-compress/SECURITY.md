@@ -34,7 +34,7 @@ Files larger than 500KB are rejected before any API call is made.
 
 ### Snyk W007 ("insecure credential handling")
 
-W007 fires on the rule that code blocks, commands, and exact error strings stay verbatim. See [Scanner warnings](../../SECURITY.md#scanner-warnings) in the repository SECURITY.md.
+W007 fires on the rule that code blocks, commands, and exact error strings stay verbatim. See [Scanner warnings](https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/SECURITY.md#scanner-warnings) in the repository SECURITY.md.
 
 ### Reporting a vulnerability
 

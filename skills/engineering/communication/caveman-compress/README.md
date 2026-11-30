@@ -45,7 +45,7 @@ mv "$BACKUP" "$BACKUP.kept" # move it aside (do not just delete it)
 
 ## Benchmarks
 
-The five fixture pairs in [`tests/caveman-compress/`](../../tests/caveman-compress/),
+The five fixture pairs in [`tests/caveman-compress/`](https://github.com/JuliusBrussee/caveman/tree/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/tests/caveman-compress),
 counted with tiktoken o200k. Reproduce with
 `uv run --with tiktoken python skills/caveman-compress/scripts/benchmark.py`.
 

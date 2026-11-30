@@ -64,5 +64,5 @@ megacave:
 ## See also
 
 - [`SKILL.md`](./SKILL.md): full LLM-facing instructions
-- [`../ultracave/`](../ultracave/) and [`../megacave/`](../megacave/): the sibling skills
-- [Caveman README](../../README.md): repo overview, install, benchmarks
+- [Ultracave](https://github.com/JuliusBrussee/caveman/tree/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/skills/ultracave) and [Megacave](https://github.com/JuliusBrussee/caveman/tree/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/skills/megacave): the sibling skills
+- [Caveman README](https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/README.md): repo overview, install, benchmarks

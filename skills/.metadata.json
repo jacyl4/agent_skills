@@ -12,6 +12,7 @@
       "tree_hash": "f50f5e7f34021937059dbda12e8f990006ab0fd1",
       "commit": "1a33048817d06df12882cb881dfc754e7039954a",
       "file_hashes": {
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
         "SKILL.md": "sha256:0160c9e7f1b73eb80347efd899a6082219d43bb9de30424667c8017628a48469",
         "references/skill-feedback.md": "sha256:d9a25e839f2af5f0b92c4af0fb0d5e075befffc711653124440a4586d3695c7f"
       }
@@ -315,8 +316,8 @@
       "file_hashes": {
         "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
-        "README.md": "sha256:42e9972951719548b83402c726e8c07a01305e609c3d49626d1cab7dc5af7315",
-        "SKILL.md": "sha256:534c0a70d4c7728815214a11e80e66cecbd2104f905f96414e6e32504381c002"
+        "README.md": "sha256:aef78de1ec7de4e37a627901c196af1e31cfe475452ecb00446cf81e60fb6c3e",
+        "SKILL.md": "sha256:fdbbebdaeefa3242cd037fd3dbf7363588dfc48b9c83d8b5f2ead62afd3065ae"
       }
     },
     "engineering/communication/caveman": {
@@ -332,7 +333,7 @@
       "file_hashes": {
         "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
-        "README.md": "sha256:e8b22f37ccb204bd00cdf98c723c0df37aeda1f5863e9ad1d634f5c839d99e5d",
+        "README.md": "sha256:4c684ab25a8521d98b41928462adeb24be0fd0e73f21b9b3ba64653cfb892a9a",
         "SKILL.md": "sha256:415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b"
       }
     },
@@ -349,7 +350,7 @@
       "file_hashes": {
         "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
-        "README.md": "sha256:a2e82924b487fc1845114c247b47c2d3c2d1bd60f90bbfa60e9831319eb964fa",
+        "README.md": "sha256:6102c88ed99e261289ae0d2d60e11b0de0a4cb74233d83c3391c6145380428ba",
         "SKILL.md": "sha256:c788a282fc75b981b421dfdad5d84ea7f83f946c126daa39cfc7d3f97845e193"
       }
     },
@@ -366,9 +367,9 @@
       "file_hashes": {
         "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
-        "README.md": "sha256:896a03bc3f2c3220aecab1892a611ec5edefaab047e8a39c498ce8c0197efa8e",
-        "SECURITY.md": "sha256:4586c95df9227f3f1d7efdced361197aa8ad7ed33056c78a789ce42f10287bb0",
-        "SKILL.md": "sha256:dd5388f085316f9f6a8b34ad906441023033596f8ac1d63b81fb20e8d3f50283",
+        "README.md": "sha256:3eca5b0173a92b1df4c62030029d87ce3a4e05f0dcdd1c4ab01579f13665d015",
+        "SECURITY.md": "sha256:cbad8eb62d14d6375fa445618e76ba53a15941acfb5c1af4a649993884d8b5f9",
+        "SKILL.md": "sha256:5832eba30df53f9390a6f45cb1b0a5c3ff1fea40f4d419218f596a30686b5b10",
         "scripts/__init__.py": "sha256:429c3e1c5cc5b9705f28d77f303c728304ae68693913ad3d5ce9b5a44c8ee40f",
         "scripts/__main__.py": "sha256:6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
         "scripts/benchmark.py": "sha256:6ff5098db623154161503595e3ef513516d1d47bed7c264c7e0378581945767b",
@@ -391,7 +392,7 @@
       "file_hashes": {
         "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
-        "README.md": "sha256:b88d5e36dfab3a681f52d6b4bfcdbe188aebd2ef9decf7f58b025a75867810e3",
+        "README.md": "sha256:fec115358fa412c13bb9175a15060531d14d57d0fd6e9fe01dd4ade5f7c66a5d",
         "SKILL.md": "sha256:0bf9ee3fc8a9258b2d5f6b8bf24ac21f0bf2e4b9b4641dbc426b74f18186f81d"
       }
     },
@@ -408,7 +409,7 @@
       "file_hashes": {
         "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
-        "README.md": "sha256:a06403b2722a069a9a2b0011772ae73296e68b4e46ace2f4b42b4ea546052b64",
+        "README.md": "sha256:a50dc743e06271ceaac353c1fab7f50e75d2c7b885505812acc830c4e1533b82",
         "SKILL.md": "sha256:599330563f19b5c59c3efddffcd7e8d9098b74c29817ab422ccd3253b103fcb8"
       }
     },
@@ -425,7 +426,7 @@
       "file_hashes": {
         "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
-        "README.md": "sha256:a6d778cf6dd8382b7c27695aa57e5d2d70e93c5b326347f6c17162f56cddbfd6",
+        "README.md": "sha256:3c246bf59a306848ece0870b65fa8cab45ece9e68218781bcb267ec4b2aacd4b",
         "SKILL.md": "sha256:4632f1611a56483df7851a0dabcc1e0c1952393cd8f5d08ddeda17f81a4e1e50"
       }
     },
@@ -681,7 +682,7 @@
       "commit": "12af471f627f866411b4bd785b19646d3672784c",
       "file_hashes": {
         "LICENSE": "sha256:4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
-        "README.md": "sha256:5e33fd716b3e1ffaca9340f645d44c193f9b446107fa67f0cce498d33025672c",
+        "README.md": "sha256:02a3c36a8b8ebfdcc46ca2dfc3f385289dbac0e345b2980f81a3e6fba4df13de",
         "SKILL.md": "sha256:3435ed963b15a1b6447746ec8844ab2cd38d8d2e8ead3451937f42df01e408c4",
         "assets/app.css": "sha256:16518c3a999fb81b2698137f1f743128c189272e8b1d411c4b02598c6755b67f",
         "assets/base.css": "sha256:aa6ea21613c79e06e06dea3d33200c78590c89b0346bb976ec07947bb45ceafa",
@@ -703,7 +704,7 @@
         "references/colour.md": "sha256:6556bcc7eed48b7bc2d0d281c28bf57c1b75e94d7ca0bde49f5d9df8c6a09351",
         "references/copy.md": "sha256:676edbe75d5f3cfd8a793010ea9f730525ae074b231a674c2426264d3398262e",
         "references/critique.md": "sha256:9c2f4392674530b3f02ac529fba53d82ab37b85f401c4c1989fbe98d6217f0b4",
-        "references/imagery.md": "sha256:518def6b2c643b295e13e66b09b66f2e3fc1421d3cf6c7dbb1dc749097ad2ad9",
+        "references/imagery.md": "sha256:e7212640a6a582e8f6042b89977bfaef30263c63310fd2e86612870a2fd7c996",
         "references/layout.md": "sha256:40080640719b07737afb94a8868afef87767a1ab4892814d9b6882e2d283453b",
         "references/motion.md": "sha256:79f94d8469898d2bf6186c198ad86ddf691a67c6536eaec36a4ec101285d9a37",
         "references/research.md": "sha256:83433646a352cae588591e05bc0a75fe1deadff55ede8851bc8dd5dd483adfc5",
@@ -884,6 +885,7 @@
       "tree_hash": "c17a787898e9606bdb07ab6e69c650c2387e0fb4",
       "commit": "1a33048817d06df12882cb881dfc754e7039954a",
       "file_hashes": {
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
         "SKILL.md": "sha256:9bda4bd3adc5ab09e30c19ea6b9a0bf673f0a4b190bf7624fc1b0dc5f1fcf9c1",
         "references/browse-the-web.md": "sha256:c78beb4ce000b40284f7fc90988471d06ac4db3c553878f29cc3276bbbfecfeb",
         "references/callable.md": "sha256:42e1c0496022b0cacd3647510d2ca3afc87159d825f7072089ccbaf2307c641a",
@@ -918,7 +920,8 @@
       "tree_hash": "3eb560a41f50d50415cac69334742f70384246cd",
       "commit": "1a33048817d06df12882cb881dfc754e7039954a",
       "file_hashes": {
-        "SKILL.md": "sha256:4ae6ab64ba0c08d3f469bd33ed7ea18166288fcc03f34d114dc2394b534bd153",
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+        "SKILL.md": "sha256:1fa354ab4a5f20ce45a1ddd2e96ff24b0367a553670aed627732adbd6935ae02",
         "references/ai-gateway/README.md": "sha256:87498b44d8f22ef991b426b8d779ab58ab40f781bbcf917c8224ecb348caee80",
         "references/ai-gateway/configuration.md": "sha256:57179b9afe4d7910c0b8c9fb4fd456d212468d2d845532bfc51ea6976a72e437",
         "references/ai-gateway/dynamic-routing.md": "sha256:36d77e7fead198ee26519390662f70d8fbb4a7c9f00d2fb91a85a241b7e29fbe",
@@ -1066,6 +1069,7 @@
       "tree_hash": "1ac66e9f133725e72cd1bef2bc2b5e75e802fc91",
       "commit": "1a33048817d06df12882cb881dfc754e7039954a",
       "file_hashes": {
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
         "SKILL.md": "sha256:3f0448eb0f9f98e1762cb5e9bedb60531587ba003d8809b3e082f6dd82cb5912",
         "references/cli-and-mcp.md": "sha256:a7b4115514ca685fd664afaa54fe27240e87ce268b854beaf9aa26a16d41e65f",
         "references/deliverability.md": "sha256:16fac60424f90fdeeb2081eb844e79b0f3f535202778b0a5b0b1c06691eb233a",
@@ -1086,7 +1090,8 @@
       "tree_hash": "741462be7b2c10fbe8ab1f36f508d5294843d06d",
       "commit": "1a33048817d06df12882cb881dfc754e7039954a",
       "file_hashes": {
-        "SKILL.md": "sha256:2981cc98ebb9d4188de2e68fa5aa75fb104f2acd38016242c688c9568698b855",
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+        "SKILL.md": "sha256:02342db5f3d003d2dc4bbf545cf2dac184c198e5408086ece7dfa2ea69d20ee2",
         "references/skill-feedback.md": "sha256:fdac0814387314f64d3ba835f0923aef86935d2818325d40aaaa0c1e07768774"
       }
     },
@@ -1101,6 +1106,7 @@
       "tree_hash": "c273db61b4290755f6a4c31b01c63d8e0a991a86",
       "commit": "1a33048817d06df12882cb881dfc754e7039954a",
       "file_hashes": {
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
         "SKILL.md": "sha256:3ecfe6dba6056996af6ba0b7b7f7d180640bea1fd7a5b3187623494ce1297868",
         "references/skill-feedback.md": "sha256:cb427d9fefe47c5f6b676980939901b0ff2f7c080168568242e4edcdd19334c9"
       }
@@ -1116,6 +1122,7 @@
       "tree_hash": "d6a4d7ccb05288d44da0cfc27ce13976bdf44df9",
       "commit": "1a33048817d06df12882cb881dfc754e7039954a",
       "file_hashes": {
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
         "SKILL.md": "sha256:ef690603d7d998a25ba9748c79f399bb75d943fe1955ba258167116c101ef98c",
         "references/rules.md": "sha256:8ec51f1270d6014763139236c3fb9f3a21a3bed4054c99b101f392eb5cb363bf",
         "references/skill-feedback.md": "sha256:f46d58cf1c577d576e544a674cd61f5665f4fa9d1e4bffa40e0dcdecf223ba9f",
@@ -1134,6 +1141,7 @@
       "tree_hash": "9f5565017c4cecc4067c0dd60567655e87a30ca6",
       "commit": "1a33048817d06df12882cb881dfc754e7039954a",
       "file_hashes": {
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
         "README.md": "sha256:d7a9b38b31941196696d85769289893612264c218f8c6dd9ead1449ef6ba7ec6",
         "SKILL.md": "sha256:077590991a3eb90c362aa380b91e6da334cc6da0001d7a9bc39fed86da13858b",
         "references/astro.md": "sha256:6e2faeba9bf9ad24c062c6a723dc37c74644e5843dd7a06164999240e83d7a96",
@@ -1162,6 +1170,7 @@
       "tree_hash": "302f7f55037fe9396dfcd961d8877d020391104c",
       "commit": "1a33048817d06df12882cb881dfc754e7039954a",
       "file_hashes": {
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
         "SKILL.md": "sha256:01c452fd0b6b3caeb4c3b06f87893e52d8e95e32f691911c1644060e00dafa0e",
         "references/configuration.md": "sha256:d6153120cb3b5301652ca3dcafe5f729be1723a7d8b099c866e66be314c78de0",
         "references/platform-apis.md": "sha256:9ca9f5a7a82f92de45d310f5e2ee05aa464ddb7a63a737529caa17fff3660f28",
@@ -1180,6 +1189,7 @@
       "tree_hash": "a008bb54eab6653272b18ee0f74ba656bb19ac8d",
       "commit": "1a33048817d06df12882cb881dfc754e7039954a",
       "file_hashes": {
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
         "SKILL.md": "sha256:a39de5c69f50e88759736a6ec7ad07f402c15f7a58a3224bcf979dce42013b13",
         "references/skill-feedback.md": "sha256:f24d02c8beebbc7484c7c9d42e957e7b58c92bcf80798e8b86111b850913a57a"
       }

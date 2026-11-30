@@ -154,7 +154,7 @@ Treatments stay within section 6: untouched, greyscale for the whole set, or mul
 - **Caption from the source** when a caption helps: what it is and when, as the archive describes it
   ("Gand, unloading a steamer, 1905"). Never write a caption that ties it to the client.
 - **Record and credit every picture.** `--get` writes the source, creator, licence and page of each
-  download to `assets/credits.json`. CC BY and CC BY-SA require a credit with the title, the creator,
+  download to the generated `credits.json` file under the output `assets` directory. CC BY and CC BY-SA require a credit with the title, the creator,
   a link to the source and a link to the licence; `--credits` prints them as one line of HTML for
   the footer (section 10). Public-domain pictures need no credit; give one anyway.
 - **Respect the licence.** CC BY-SA: an altered version (recoloured, combined with other pictures)

@@ -52,7 +52,7 @@ python3 -m scripts <absolute_filepath>
 - Code blocks (fenced ``` and indented)
 - Inline code (`backtick content`)
 - URLs and links (full URLs, markdown links)
-- File paths (`/src/components/...`, `./config.yaml`)
+- Absolute and relative file paths
 - Commands (`npm install`, `git commit`, `docker build`)
 - Technical terms (library names, API names, protocols, algorithms)
 - Proper nouns (project names, people, companies)

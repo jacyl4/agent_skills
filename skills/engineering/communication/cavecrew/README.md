@@ -29,7 +29,7 @@ Triggers on phrases like "delegate to subagent", "use cavecrew", "spawn investig
 
 Locate → fix → verify (most common):
 
-1. `cavecrew-investigator` returns site list (file path with line number, symbol, note)
+1. `cavecrew-investigator` returns site list (`path:line`, symbol, note)
 2. Main thread picks 1-2 sites, hands paths to `cavecrew-builder`
 3. `cavecrew-reviewer` audits the resulting diff
 
@@ -61,7 +61,7 @@ plugin update or reinstall.
 ## See also
 
 - [`SKILL.md`](./SKILL.md): full decision matrix and output contracts
-- [`agents/cavecrew-investigator.md`](https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/agents/cavecrew-investigator.md)
-- [`agents/cavecrew-builder.md`](https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/agents/cavecrew-builder.md)
-- [`agents/cavecrew-reviewer.md`](https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/agents/cavecrew-reviewer.md)
-- [Caveman README](https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/README.md): repo overview
+- [`agents/cavecrew-investigator.md`](../../agents/cavecrew-investigator.md)
+- [`agents/cavecrew-builder.md`](../../agents/cavecrew-builder.md)
+- [`agents/cavecrew-reviewer.md`](../../agents/cavecrew-reviewer.md)
+- [Caveman README](../../README.md): repo overview

@@ -234,6 +234,8 @@
       "tree_hash": "e3240b6fc52578ee83152abe581a78c1ed513234",
       "commit": "fecece3ee6054f419d2e8ecca899d7498142d417",
       "file_hashes": {
+        "LICENSE": "sha256:7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
+        "NOTICE": "sha256:3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b",
         "SKILL.md": "sha256:83a098681b43a1541ae2e33c799aee99dc0a4d120ca9f5ce4f7c192934c42b0b"
       }
     },
@@ -312,6 +314,8 @@
       "tree_hash": "e2165028c108d999938a3419ab471e07b47ed381",
       "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
       "file_hashes": {
+        "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
         "README.md": "sha256:42e9972951719548b83402c726e8c07a01305e609c3d49626d1cab7dc5af7315",
         "SKILL.md": "sha256:e54e028c539db5137b332a23d1ae97fbac12b415ce294315a1796cd62e161674"
       }
@@ -361,6 +365,8 @@
       "tree_hash": "daa240a23dd90b80552f231061d497a885699da3",
       "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
       "file_hashes": {
+        "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
         "README.md": "sha256:6de8dae3136ed5ce445e5fcb7eb1acd8ad621b78992d08ff0cbabe995e751f59",
         "SECURITY.md": "sha256:8f8a9bf09e2892b8241f7c1288ace1e9d315c827fab001c78129f6ef7878e6f5",
         "SKILL.md": "sha256:86c5f0331fc686400ff5d5b49298c8440fb1e7e3c5479e0483f5ec91314bfeb9",
@@ -418,6 +424,8 @@
       "tree_hash": "95e2371a57cda91058f4a611b8082ea0d0e16683",
       "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
       "file_hashes": {
+        "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "NOTICE": "sha256:20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
         "README.md": "sha256:a6d778cf6dd8382b7c27695aa57e5d2d70e93c5b326347f6c17162f56cddbfd6",
         "SKILL.md": "sha256:245bf54f5b542a1746bfc8d0e32eeef32f5958e9ceeb412494052831e1d01da4"
       }
@@ -673,6 +681,7 @@
       "tree_hash": "90f92ba7a3ce514cf85a2809583712dbd14106ea",
       "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
       "file_hashes": {
+        "LICENSE": "sha256:4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
         "SKILL.md": "sha256:0c7a5852a5217be79cab422c6d58329b776f0c25bd6da8a7a01707ce75be6206",
         "assets/backgrounds/backgrounds.css": "sha256:86fcfe354fc850ee7b9ace2937199d9180173448bfc63d286d48b26c4fca4b99",
         "assets/backgrounds/backgrounds.js": "sha256:9a4ad0356d57636d4feabfe07adc17009fdb5515172f90b5ef3b5f1c41f0fa68",
@@ -2503,6 +2512,7 @@
       "tree_hash": "6eb1e83fc674d5e52e56b61cf2873aa32eb44317",
       "commit": "ff191de7d903788eceaf516a514ae7d3b56b924a",
       "file_hashes": {
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
         "SKILL.md": "sha256:42635e09c9bfae76366ba72d7876b441fee48c67f4915ec7356c721ecb759322",
         "references/ai-gateway/README.md": "sha256:87498b44d8f22ef991b426b8d779ab58ab40f781bbcf917c8224ecb348caee80",
         "references/ai-gateway/configuration.md": "sha256:57179b9afe4d7910c0b8c9fb4fd456d212468d2d845532bfc51ea6976a72e437",
@@ -2667,6 +2677,7 @@
       "tree_hash": "55ec81e0b6e4c26906b03c763270ee7367f2d612",
       "commit": "ff191de7d903788eceaf516a514ae7d3b56b924a",
       "file_hashes": {
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
         "SKILL.md": "sha256:5e9b81bfe4ebd1737346123679eaca0004b9d3ab9a0239729103b442e0f89614",
         "references/skill-feedback.md": "sha256:fdac0814387314f64d3ba835f0923aef86935d2818325d40aaaa0c1e07768774"
       }
@@ -2746,6 +2757,7 @@
       "tree_hash": "82b367b39fd2b7fe77bd2859bd09b3cff80907c9",
       "commit": "ff191de7d903788eceaf516a514ae7d3b56b924a",
       "file_hashes": {
+        "LICENSE": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
         "SKILL.md": "sha256:01c452fd0b6b3caeb4c3b06f87893e52d8e95e32f691911c1644060e00dafa0e",
         "references/configuration.md": "sha256:d6153120cb3b5301652ca3dcafe5f729be1723a7d8b099c866e66be314c78de0",
         "references/platform-apis.md": "sha256:9ca9f5a7a82f92de45d310f5e2ee05aa464ddb7a63a737529caa17fff3660f28",

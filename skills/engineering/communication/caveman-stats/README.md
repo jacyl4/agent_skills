@@ -40,8 +40,8 @@ Savings: unknown — no measured comparison for this session.
 ## See also
 
 - [`SKILL.md`](./SKILL.md) — hook contract
-- [Honest Numbers](../../docs/HONEST-NUMBERS.md) — measurement limits
-- [Caveman README](../../README.md) — repo overview
+- [Honest Numbers](https://github.com/JuliusBrussee/caveman/blob/41d4d9afb04a62a4ced3285326998b44895493b1/docs/HONEST-NUMBERS.md) — measurement limits
+- [Caveman README](https://github.com/JuliusBrussee/caveman/blob/41d4d9afb04a62a4ced3285326998b44895493b1/README.md) — repo overview
 
 Gemini CLI uses its native `/stats model` or `/stats session` report. The Caveman
 command points there; it cannot access Gemini's live metrics or aggregate Claude

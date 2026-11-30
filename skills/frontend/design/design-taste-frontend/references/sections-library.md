@@ -817,7 +817,7 @@ parts (`sections.md`, Product).
 
 **Key art.** The hero's picture (the `photo` hero's photograph, the `film` hero's poster, or the
 `product` stage) and the world's band: the stand-in photograph of the setting there (a render only
-when the brief asks for 3D), the comment naming `assets/client/key-art.jpg`.
+when the brief asks for 3D), the comment naming the intended project path for the client’s key art (key-art.jpg in the assets/client directory).
 
 **Mistakes.** A slot the brief names and the page leaves out; an empty, grey or black frame; a
 play button that does nothing; a `<source>` pointing at a file that is not there; a caption saying

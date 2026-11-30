@@ -24,7 +24,7 @@ Rule of thumb: **if you'd want the subagent's output in 1/3 the tokens, pick cav
 
 ## Why this exists (the real win)
 
-Subagent tool results get injected into main context verbatim. A vanilla `Explore` that returns 2k tokens of prose costs 2k tokens of main-context budget every time. The same finding from `cavecrew-investigator` comes back as a compressed `path:line` table instead. Across 20 delegations in one session that's the difference between context exhaustion and finishing the task.
+Subagent tool results get injected into main context verbatim. A vanilla `Explore` that returns 2k tokens of prose costs 2k tokens of main-context budget every time. The same finding from `cavecrew-investigator` comes back as a compressed table of file paths and line numbers instead. Across 20 delegations in one session that's the difference between context exhaustion and finishing the task.
 
 ## Output contracts
 
@@ -36,7 +36,7 @@ What main thread can rely on per agent:
 - path:line — `symbol` — short note
 totals: <counts>.
 ```
-Or `No match.` Always file-path-first, line-number-attached, backticked symbols. Safe to grep with `path:\d+`.
+Or `No match.` Always file-path-first, line-number-attached, backticked symbols. Search for a file path followed by a colon and the line number.
 
 **`cavecrew-builder`**
 ```
@@ -68,7 +68,7 @@ Skip investigator. Hand exact path:line to `cavecrew-builder` directly.
 ## Subagent briefing
 
 Give subagents concise, self-contained handoffs:
-- Name the exact working directory (or worktree path) and target `path:line` ranges up front.
+- Name the exact working directory (or worktree path) and target file paths and line ranges up front.
 - Do not include slash-command triggers or hook keywords that would switch modes or fire unrelated hooks inside the subagent.
 - Keep git identity and config repo-local (`git -C <repo> config user.name ...`); never mutate global git config from a subagent.
 

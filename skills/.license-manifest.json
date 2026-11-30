@@ -41,6 +41,15 @@
       }
     },
     {
+      "path": "automation/local/skillshare/LICENSE",
+      "sha256": "484a676e20cc8740feacc4b8bc173273fdcd9bd1280d82065dffe8edc1363866",
+      "origin": {
+        "kind": "github-root-notice",
+        "url": "https://raw.githubusercontent.com/runkids/skillshare/0fb44e537a016e64471fc673bfd660e5b674c82e/LICENSE",
+        "commit": "0fb44e537a016e64471fc673bfd660e5b674c82e"
+      }
+    },
+    {
       "path": "automation/skills/create-skill/LICENSE",
       "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
       "origin": {

@@ -227,78 +227,6 @@
       }
     },
     {
-      "path": "engineering/communication/caveman-commit/LICENSE",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/LICENSE",
-        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
-      }
-    },
-    {
-      "path": "engineering/communication/caveman-commit/NOTICE",
-      "sha256": "14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/NOTICE",
-        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
-      }
-    },
-    {
-      "path": "engineering/communication/caveman-help/LICENSE",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/LICENSE",
-        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
-      }
-    },
-    {
-      "path": "engineering/communication/caveman-help/NOTICE",
-      "sha256": "14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/NOTICE",
-        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
-      }
-    },
-    {
-      "path": "engineering/communication/caveman-review/LICENSE",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/LICENSE",
-        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
-      }
-    },
-    {
-      "path": "engineering/communication/caveman-review/NOTICE",
-      "sha256": "14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/NOTICE",
-        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
-      }
-    },
-    {
-      "path": "engineering/communication/caveman-stats/LICENSE",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/LICENSE",
-        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
-      }
-    },
-    {
-      "path": "engineering/communication/caveman-stats/NOTICE",
-      "sha256": "14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/NOTICE",
-        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
-      }
-    },
-    {
       "path": "engineering/communication/caveman/LICENSE",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "origin": {
@@ -386,15 +314,6 @@
         "kind": "github-root-notice",
         "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/7801d061243d7b753bad0e0b3c057cd250b11755/LICENSE",
         "commit": "7801d061243d7b753bad0e0b3c057cd250b11755"
-      }
-    },
-    {
-      "path": "engineering/practices/full-output-enforcement/LICENSE",
-      "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/f624f37a8c650b9cc550253104925efe4c8de246/LICENSE",
-        "commit": "f624f37a8c650b9cc550253104925efe4c8de246"
       }
     },
     {
@@ -521,24 +440,6 @@
         "kind": "github-skill-notice",
         "url": "https://raw.githubusercontent.com/anthropics/skills/6e83444ffacecd38b93d1be8381967de84a427f6/skills/frontend-design/LICENSE.txt",
         "commit": "6e83444ffacecd38b93d1be8381967de84a427f6"
-      }
-    },
-    {
-      "path": "frontend/design/gpt-taste/LICENSE",
-      "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/f624f37a8c650b9cc550253104925efe4c8de246/LICENSE",
-        "commit": "f624f37a8c650b9cc550253104925efe4c8de246"
-      }
-    },
-    {
-      "path": "frontend/design/high-end-visual-design/LICENSE",
-      "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/f624f37a8c650b9cc550253104925efe4c8de246/LICENSE",
-        "commit": "f624f37a8c650b9cc550253104925efe4c8de246"
       }
     },
     {

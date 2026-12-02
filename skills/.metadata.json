@@ -407,74 +407,6 @@
         "SKILL.md": "sha256:415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b"
       }
     },
-    "engineering/communication/caveman-commit": {
-      "source": "https://github.com/JuliusBrussee/caveman/skills/caveman-commit",
-      "type": "github-subdir",
-      "group": "engineering/communication",
-      "installed_at": "2026-12-02T21:06:56.188634+08:00",
-      "repo_url": "https://github.com/JuliusBrussee/caveman",
-      "subdir": "skills/caveman-commit",
-      "version": "41d4d9a",
-      "tree_hash": "7b600195c1d3cdd277dc608c56384c86afb7ec11",
-      "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
-      "file_hashes": {
-        "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-        "NOTICE": "sha256:14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129",
-        "README.md": "sha256:f39fd909ff90a8e3d633dec44de4be56c33cd8f925cb03326b6b77883f91faf9",
-        "SKILL.md": "sha256:c788a282fc75b981b421dfdad5d84ea7f83f946c126daa39cfc7d3f97845e193"
-      }
-    },
-    "engineering/communication/caveman-help": {
-      "source": "https://github.com/JuliusBrussee/caveman/skills/caveman-help",
-      "type": "github-subdir",
-      "group": "engineering/communication",
-      "installed_at": "2026-12-02T21:06:56.188634+08:00",
-      "repo_url": "https://github.com/JuliusBrussee/caveman",
-      "subdir": "skills/caveman-help",
-      "version": "41d4d9a",
-      "tree_hash": "f017cd6f707954e2a351d78389432a8322281224",
-      "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
-      "file_hashes": {
-        "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-        "NOTICE": "sha256:14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129",
-        "README.md": "sha256:434924bcb81c316c0995f688dbd9d983353db3611ff78d2f4c39d5de4e1aff59",
-        "SKILL.md": "sha256:0bf9ee3fc8a9258b2d5f6b8bf24ac21f0bf2e4b9b4641dbc426b74f18186f81d"
-      }
-    },
-    "engineering/communication/caveman-review": {
-      "source": "https://github.com/JuliusBrussee/caveman/skills/caveman-review",
-      "type": "github-subdir",
-      "group": "engineering/communication",
-      "installed_at": "2026-12-02T21:06:56.188634+08:00",
-      "repo_url": "https://github.com/JuliusBrussee/caveman",
-      "subdir": "skills/caveman-review",
-      "version": "41d4d9a",
-      "tree_hash": "515d07fbd383fb9a15ad94647d133f681dc56197",
-      "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
-      "file_hashes": {
-        "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-        "NOTICE": "sha256:14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129",
-        "README.md": "sha256:be6b720898bf9a7b84dbfb16886c4b416714613696cf177f9a8ac5b506267efc",
-        "SKILL.md": "sha256:599330563f19b5c59c3efddffcd7e8d9098b74c29817ab422ccd3253b103fcb8"
-      }
-    },
-    "engineering/communication/caveman-stats": {
-      "source": "https://github.com/JuliusBrussee/caveman/skills/caveman-stats",
-      "type": "github-subdir",
-      "group": "engineering/communication",
-      "installed_at": "2026-12-02T21:06:56.188634+08:00",
-      "repo_url": "https://github.com/JuliusBrussee/caveman",
-      "subdir": "skills/caveman-stats",
-      "version": "41d4d9a",
-      "tree_hash": "95e2371a57cda91058f4a611b8082ea0d0e16683",
-      "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
-      "file_hashes": {
-        "LICENSE": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-        "NOTICE": "sha256:14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129",
-        "README.md": "sha256:aa08c838315afbe7b1e5b25023290f2b764ddb37182534ef67c4aeeb7bc3e005",
-        "SKILL.md": "sha256:245bf54f5b542a1746bfc8d0e32eeef32f5958e9ceeb412494052831e1d01da4"
-      }
-    },
     "engineering/design/design-an-interface": {
       "source": "https://github.com/mattpocock/skills/skills/design-an-interface",
       "type": "github-subdir",
@@ -595,22 +527,6 @@
       "file_hashes": {
         "LICENSE": "sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab",
         "SKILL.md": "sha256:33fe4ebe22a460924e5d4a261e223df22e409cc94ab76182bee9fb91a3ef022e"
-      }
-    },
-    "engineering/practices/full-output-enforcement": {
-      "source": "https://github.com/Leonxlnx/taste-skill/skills/output-skill",
-      "type": "github-subdir",
-      "group": "engineering/practices",
-      "branch": "f624f37a8c650b9cc550253104925efe4c8de246",
-      "installed_at": "2026-12-02T21:06:56.188634+08:00",
-      "repo_url": "https://github.com/Leonxlnx/taste-skill",
-      "subdir": "skills/output-skill",
-      "version": "f624f37",
-      "tree_hash": "3dd6ad49b667d15182acddc9d3e4f7763ae33c9c",
-      "commit": "f624f37a8c650b9cc550253104925efe4c8de246",
-      "file_hashes": {
-        "LICENSE": "sha256:4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
-        "SKILL.md": "sha256:e5bf48b1ae561511439cf71672209a10a88cee0968cc925909ff861dfa0a96a7"
       }
     },
     "engineering/practices/karpathy-guidelines": {
@@ -2472,38 +2388,6 @@
         "SKILL.md": "sha256:d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
       }
     },
-    "frontend/design/gpt-taste": {
-      "source": "https://github.com/Leonxlnx/taste-skill/skills/gpt-tasteskill",
-      "type": "github-subdir",
-      "group": "frontend/design",
-      "branch": "f624f37a8c650b9cc550253104925efe4c8de246",
-      "installed_at": "2026-12-02T21:06:56.188634+08:00",
-      "repo_url": "https://github.com/Leonxlnx/taste-skill",
-      "subdir": "skills/gpt-tasteskill",
-      "version": "f624f37",
-      "tree_hash": "838fd5f2d48fd6f4f3171804c549e76b98d2320c",
-      "commit": "f624f37a8c650b9cc550253104925efe4c8de246",
-      "file_hashes": {
-        "LICENSE": "sha256:4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
-        "SKILL.md": "sha256:d2dfb60b01f5b45bdc2d25a3c6a7eed04d6ec59715361182c2f49369a3f87a77"
-      }
-    },
-    "frontend/design/high-end-visual-design": {
-      "source": "https://github.com/Leonxlnx/taste-skill/skills/soft-skill",
-      "type": "github-subdir",
-      "group": "frontend/design",
-      "branch": "f624f37a8c650b9cc550253104925efe4c8de246",
-      "installed_at": "2026-12-02T21:06:56.188634+08:00",
-      "repo_url": "https://github.com/Leonxlnx/taste-skill",
-      "subdir": "skills/soft-skill",
-      "version": "f624f37",
-      "tree_hash": "1b5943432ddd1b980206968c529a323cc992dbec",
-      "commit": "f624f37a8c650b9cc550253104925efe4c8de246",
-      "file_hashes": {
-        "LICENSE": "sha256:4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
-        "SKILL.md": "sha256:e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc"
-      }
-    },
     "frontend/design/imagegen-frontend-mobile": {
       "source": "https://github.com/Leonxlnx/taste-skill/skills/imagegen-frontend-mobile",
       "type": "github-subdir",
@@ -2793,21 +2677,6 @@
         "SKILL.md": "sha256:fe40bb248c59eccfcd6c8bfd3d9c8ccd3f529c51223e863190b58b68d7a926e8",
         "references/A11Y-PATTERNS.md": "sha256:f10e238dd4dd3c4f51134c2056bc02d3dd4f8fb6ccc9145c2c1ba7aab4d58140",
         "references/WCAG.md": "sha256:16683e025e3833d931c9d880645d98a448827f97e10189b6c8f12c832e7a2361"
-      }
-    },
-    "frontend/quality/web-design-guidelines": {
-      "source": "https://github.com/vercel-labs/agent-skills/skills/web-design-guidelines",
-      "type": "github-subdir",
-      "group": "frontend/quality",
-      "installed_at": "2026-12-02T20:48:08.893466+08:00",
-      "repo_url": "https://github.com/vercel-labs/agent-skills",
-      "subdir": "skills/web-design-guidelines",
-      "version": "5a37a63",
-      "tree_hash": "8ff770c9b25b9fdb5a97503fc98d86b723813031",
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "file_hashes": {
-        "SKILL.md": "sha256:360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070",
-        "references/command.md": "sha256:d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234"
       }
     },
     "frontend/quality/web-quality-audit": {

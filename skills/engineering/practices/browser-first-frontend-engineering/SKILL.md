@@ -84,7 +84,7 @@ Use this skill when the task involves:
 - Choosing between React, Vue, Svelte, Astro, Solid, Qwik, vanilla, Web Components, or server-first rendering
 
 **Picot-style codebase review trigger (2026-06 session learning)**:
-When the project under analysis contains a SvelteKit/Svelte frontend with interaction-heavy God Nodes (ZoomViewer, PhotoStream, PrefetchOrchestrator, UploadQueue, DirectoryPanel, etc.), **proactively load and apply** this skill together with `design-taste-frontend` and the `gsap-*` series. Do not default to only `graphify` + `codegraph`. The browser execution model, compositor-friendly animation, and high-end design engineering patterns are first-class concerns for such codebases.
+When the project under analysis contains a SvelteKit/Svelte frontend with interaction-heavy God Nodes (ZoomViewer, PhotoStream, PrefetchOrchestrator, UploadQueue, DirectoryPanel, etc.), **proactively load and apply** this skill together with `design-taste-frontend`. When the project already uses GSAP, consult the relevant GSAP documentation as needed. Do not default to only `graphify` + `codegraph`. The browser execution model, compositor-friendly animation, and high-end design engineering patterns are first-class concerns for such codebases.
 
 ## Non-Goals
 

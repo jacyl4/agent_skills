@@ -1,2 +1,7 @@
 # Unified diff context lines intentionally contain leading spaces before tabs.
 tooling/patches/*.patch -whitespace
+
+# Verified third-party notices must keep their original bytes on every platform.
+skills/**/LICENSE -text
+skills/**/LICENSE.txt -text
+skills/**/NOTICE -text

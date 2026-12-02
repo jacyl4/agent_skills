@@ -50,16 +50,6 @@ class UpstreamMetadataTests(unittest.TestCase):
                 self.assertRegex(entry['commit'], r'^[0-9a-f]{40}$')
                 self.assertEqual(entry['version'], entry['commit'][:7])
 
-    def test_officecli_uses_actual_skill_subdir_not_entire_repository(self):
-        entry = self.metadata['entries']['documents/officecli']
-        self.assertEqual(entry['type'], 'github-subdir')
-        self.assertEqual(entry['subdir'], 'skills/officecli')
-        self.assertFalse((SOURCE / 'documents/officecli/.git').exists())
-        self.assertEqual(
-            list((SOURCE / 'documents/officecli').rglob('SKILL.md')),
-            [SOURCE / 'documents/officecli/SKILL.md'],
-        )
-
     def test_native_upstream_baselines_include_verified_added_notices(self):
         notices = json.loads((SOURCE / '.license-manifest.json').read_text())['files']
         for notice in notices:

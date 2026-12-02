@@ -1,102 +1,94 @@
 ---
 name: design-an-interface
-description: Produce 3+ radically different designs for a module, API, or interface, compare them in prose, and synthesize a recommendation. Use when asked to "design an interface", "shape this API", "design it twice", "explore module boundaries", or when planning a new deep module and the first idea is unlikely to be the best. Based on "Design It Twice" from A Philosophy of Software Design — the value is the contrast, not the first draft.
+description: Generate multiple radically different interface designs for a module using parallel sub-agents. Use when user wants to design an API, explore interface options, compare module shapes, or mentions "design it twice".
 ---
 
-<objective>
-Generate at least three radically different interface designs for a single module or API, present them sequentially, compare them honestly, and recommend one (or a hybrid). The goal is to surface the design space — not to pick fast. A small interface hiding significant complexity is a deep module; a large interface with thin implementation is a shallow one. Optimize for the former.
-</objective>
+# Design an Interface
 
-<context>
-This skill runs during planning — before `S##-PLAN.md` task decomposition, or mid-slice when a seam turns out to be more load-bearing than the roadmap assumed. It is not for picking between two libraries. It is for shaping the interface your own code will expose.
+Based on "Design It Twice" from "A Philosophy of Software Design": your first idea is unlikely to be the best. Generate multiple radically different designs, then compare.
 
-Typical invocation points:
-- A slice plan says "add module X" and the shape of X is not obvious.
-- Two callers are about to grow coupled to an interface that has not been designed on purpose.
-- A refactor surfaces a seam that needs to be re-cut deliberately.
-</context>
+## Workflow
 
-<core_principle>
-**RADICALLY DIFFERENT, NOT VARIANTS.** Three designs with different method names are one design. Three designs that hide different things, expose different axes of control, or invert the caller/callee relationship are three designs. Enforce real divergence by assigning each sub-agent a constraint that would force a different shape.
+### 1. Gather Requirements
 
-**INTERFACE, NOT IMPLEMENTATION.** Do not estimate effort. Do not argue about how hard it is to build. Argue about how the interface behaves from the caller's side and what it hides internally.
-</core_principle>
+Before designing, understand:
 
-<process>
+- [ ] What problem does this module solve?
+- [ ] Who are the callers? (other modules, external users, tests)
+- [ ] What are the key operations?
+- [ ] Any constraints? (performance, compatibility, existing patterns)
+- [ ] What should be hidden inside vs exposed?
 
-## Step 1: Gather requirements
+Ask: "What does this module need to do? Who will use it?"
 
-Before spawning anything, answer in the conversation:
+### 2. Generate Designs (Parallel Sub-Agents)
 
-- What problem does the module solve?
-- Who calls it? (other modules, external users, tests)
-- What are the key operations?
-- What constraints exist? (performance, compatibility, existing patterns)
-- What should stay hidden inside vs be exposed?
+Spawn 3+ sub-agents simultaneously using Task tool. Each must produce a **radically different** approach.
 
-If the user did not supply all of these, ask — one round, 1–3 questions max, per the ask-vs-infer rule.
+```
+Prompt template for each sub-agent:
 
-## Step 2: Spawn parallel design agents
+Design an interface for: [module description]
 
-Use `Agent(subagent_type=general-purpose)` for 3–4 agents in one message so they run concurrently. Each agent gets the same requirements brief plus one divergent constraint:
+Requirements: [gathered requirements]
 
-- Agent 1: "Minimize method count — 1 to 3 entry points max."
-- Agent 2: "Maximize flexibility — support many extension points and composition."
-- Agent 3: "Optimize for the single most common caller — make the default case trivial and the advanced case possible."
-- Agent 4 (optional): "Design around a ports-and-adapters boundary — interface is the port, concrete implementations are adapters."
+Constraints for this design: [assign a different constraint to each agent]
+- Agent 1: "Minimize method count - aim for 1-3 methods max"
+- Agent 2: "Maximize flexibility - support many use cases"
+- Agent 3: "Optimize for the most common case"
+- Agent 4: "Take inspiration from [specific paradigm/library]"
 
-Each agent returns:
+Output format:
+1. Interface signature (types/methods)
+2. Usage example (how caller uses it)
+3. What this design hides internally
+4. Trade-offs of this approach
+```
 
-1. Interface signature (types, methods, params)
-2. One worked usage example showing a real caller
-3. What complexity this design keeps internal
-4. Trade-offs — what it's bad at
+### 3. Present Designs
 
-## Step 3: Present sequentially
+Show each design with:
 
-Show the three designs one after another. Let the user read each before the next. Do not lead with the comparison — the value is in feeling the shape of each option first.
+1. **Interface signature** - types, methods, params
+2. **Usage examples** - how callers actually use it in practice
+3. **What it hides** - complexity kept internal
 
-## Step 4: Compare in prose
+Present designs sequentially so user can absorb each approach before comparison.
 
-After all three are on the page, compare them on:
+### 4. Compare Designs
 
-- **Simplicity** — fewer methods and simpler params are easier to learn and harder to misuse
-- **Depth** — small interface hiding significant complexity (good) vs large interface with thin implementation (bad)
-- **Generality vs specialization** — does it cover the real use case without overfitting?
-- **Efficiency of the shape** — does the interface let the implementation be efficient, or force awkward internals?
-- **Misuse surface** — what can a caller do wrong?
+After showing all designs, compare them on:
 
-Prose, not a table. Highlight where the designs diverge most sharply — that is where the interesting trade-off lives.
+- **Interface simplicity**: fewer methods, simpler params
+- **General-purpose vs specialized**: flexibility vs focus
+- **Implementation efficiency**: does shape allow efficient internals?
+- **Depth**: small interface hiding significant complexity (good) vs large interface with thin implementation (bad)
+- **Ease of correct use** vs **ease of misuse**
 
-## Step 5: Recommend
+Discuss trade-offs in prose, not tables. Highlight where designs diverge most.
 
-Be opinionated. Pick one, or propose a hybrid that takes specific elements from multiple designs. State the reason in one paragraph. The user wants a strong read, not a menu.
+### 5. Synthesize
 
-## Step 6: Capture the decision
+Often the best design combines insights from multiple options. Ask:
 
-Once the user picks:
+- "Which design best fits your primary use case?"
+- "Any elements from other designs worth incorporating?"
 
-- Append to `.gsd/DECISIONS.md` with the chosen shape and the reason.
-- If a slice is active, update `S##-CONTEXT.md` with the interface sketch.
-- Do not write the implementation — that happens during execute.
+## Evaluation Criteria
 
-</process>
+From "A Philosophy of Software Design":
 
-<anti_patterns>
+**Interface simplicity**: Fewer methods, simpler params = easier to learn and use correctly.
 
-- **Three-variants-of-the-same-idea:** all three use a builder, all three return the same object, etc. Kill and re-spawn.
-- **Implementation creep:** proposing file paths, call graphs, or internal data structures. Keep it at interface shape.
-- **Skipping comparison:** presenting three designs and asking "which do you like?" The comparison is the whole skill.
-- **Effort-based ranking:** "#2 is easiest to build" is not an interface argument. Rank by what the caller experiences.
+**General-purpose**: Can handle future use cases without changes. But beware over-generalization.
 
-</anti_patterns>
+**Implementation efficiency**: Does interface shape allow efficient implementation? Or force awkward internals?
 
-<success_criteria>
+**Depth**: Small interface hiding significant complexity = deep module (good). Large interface with thin implementation = shallow module (avoid).
 
-- [ ] 3+ genuinely different interface shapes were produced.
-- [ ] Each design shows a real usage example, not a type signature in isolation.
-- [ ] Trade-offs are named per design.
-- [ ] A specific recommendation (or hybrid) is on the page with a reason.
-- [ ] The decision is captured in `.gsd/DECISIONS.md` or the active `S##-CONTEXT.md`.
+## Anti-Patterns
 
-</success_criteria>
+- Don't let sub-agents produce similar designs - enforce radical difference
+- Don't skip comparison - the value is in contrast
+- Don't implement - this is purely about interface shape
+- Don't evaluate based on implementation effort

@@ -1,7 +1,21 @@
+# Use LF for text in the index and working tree on every platform.
+* text=auto eol=lf
+
+# Keep Windows command scripts compatible with cmd.exe.
+*.[bB][aA][tT] text eol=crlf
+*.[cC][mM][dD] text eol=crlf
+
 # Unified diff context lines intentionally contain leading spaces before tabs.
 tooling/patches/*.patch -whitespace
 
 # Verified third-party notices must keep their original bytes on every platform.
-skills/**/LICENSE -text
-skills/**/LICENSE.txt -text
-skills/**/NOTICE -text
+LICENSE -text
+LICENSE.txt -text
+LICENSE.md -text
+LICENSE.import-baseline -text
+NOTICE -text
+NOTICE.txt -text
+COPYING -text
+
+# Vercel's generated Markdown uses trailing spaces for hard line breaks.
+skills/frontend/react/vercel-react-best-practices/AGENTS.md whitespace=-blank-at-eol

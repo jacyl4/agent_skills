@@ -2,17 +2,16 @@
 
 本仓库的 `skills/` 是自维护 Skills 的唯一内容主源；仓库根仅负责 Git 和工程维护。GitLab 管版本，Skillshare 管本机发现、展示和分发；不要再在各 Agent 目录中维护独立副本。
 
-当前主源为 **104 项不重名技能**。归集时的 126 项包含后续移除的 22 项 Hermes 平台专用技能。详见[归集记录](docs/skill-collection.md)。
+当前主源为 **62 项不重名技能**。历史归集记录包含后续移除的 Hermes 和 Cloudflare 平台专用技能。详见[归集记录](docs/skill-collection.md)。
 
 | 分类 | 内容 | 数量 |
 |---|---|---:|
-| automation | 本机工具、浏览器、技能与工作流 | 13 |
+| automation | 本机工具、浏览器、技能与工作流 | 5 |
 | data | Honker / SQLite 事件引擎 | 1 |
 | documents | OfficeCLI、Morph 与文档专项 | 11 |
-| engineering | 规划、开发、测试、审查与维护 | 38 |
-| frontend | 设计、质量、React、GSAP | 28 |
-| platforms | Cloudflare 专项 | 10 |
-| writing | 中文写作、文档、Hermes SOUL 维护 | 3 |
+| engineering | 规划、开发、测试、审查与维护 | 20 |
+| frontend | 设计、质量、React、GSAP | 24 |
+| writing | 中文写作 | 1 |
 
 当前管理入口：**https://fwd.seso.icu:34000/**（内网/VPN，域名需内网解析到网关，systemd持久运行）。[反代与服务运维](docs/skillshare-resident-proxy.md)。
 
@@ -26,7 +25,6 @@ agent_skills/
 │   ├── documents/
 │   ├── engineering/
 │   ├── frontend/
-│   ├── platforms/
 │   ├── writing/
 │   ├── .skillignore         # 技能启停规则
 │   ├── .metadata.json       # Skillshare 原生 GitHub 来源与版本
@@ -82,7 +80,7 @@ PYTHONDONTWRITEBYTECODE=1 "$PYTHON" tooling/scripts/sync_skills.py --apply
 
 ## GitHub 上游与升级
 
-已为55项技能关联6个GitHub上游，支持Skillshare原生来源展示、检查与单项更新；原13项与本轮新增58项先保留本地管理；不猜测远程来源。**本轮未升级内容。普通技能升级会覆盖本地修改，不会自动合并。** 先备份并单项审核，不批量更新。
+目前有 58 项技能关联 GitHub 上游，支持通过 Skillshare 查看来源、检查更新和单项升级。其余技能由本仓库维护。普通技能升级可能覆盖本地修改。升级前先备份并逐项审核。
 
 - [来源关联、例外项和升级流程](docs/upstream-updates.md)
 - [逐项来源与本地适配证据](docs/upstream-sources.json)

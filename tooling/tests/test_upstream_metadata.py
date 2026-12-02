@@ -70,18 +70,11 @@ class UpstreamMetadataTests(unittest.TestCase):
                     self.assertEqual(entry['file_hashes'][path.name],
                                      'sha256:' + notice['sha256'])
 
-    def test_local_wrappers_are_not_bound_to_product_repositories(self):
-        for path in ('automation/local/graphify', 'writing/talk-normal'):
-            self.assertNotIn(path, self.metadata['entries'])
-
-    def test_legacy_taste_has_its_own_upstream_directory(self):
-        entries = self.metadata['entries']
-        current = entries['frontend/design/design-taste-frontend']
-        legacy = entries['frontend/design/design-taste-frontend-v1']
+    def test_taste_uses_the_current_upstream_directory(self):
+        current = self.metadata['entries']['frontend/design/design-taste-frontend']
         self.assertEqual(current['subdir'], 'skills/taste-skill')
-        self.assertEqual(legacy['subdir'], 'skills/taste-skill-v1')
         self.assertEqual(current['repo_url'].removesuffix('.git'),
-                         legacy['repo_url'].removesuffix('.git'))
+                         'https://github.com/Leonxlnx/taste-skill')
 
 
 if __name__ == '__main__':

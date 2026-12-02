@@ -2,45 +2,6 @@
   "version": 1,
   "files": [
     {
-      "path": "automation/agents/btw/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/btw/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 1.0,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "automation/agents/create-gsd-extension/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/create-gsd-extension/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.993333,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "automation/agents/forensics/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/forensics/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.972417,
-        "exact_payload": false
-      }
-    },
-    {
       "path": "automation/local/skillshare/LICENSE",
       "sha256": "484a676e20cc8740feacc4b8bc173273fdcd9bd1280d82065dffe8edc1363866",
       "origin": {
@@ -50,64 +11,21 @@
       }
     },
     {
-      "path": "automation/skills/create-skill/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/create-skill/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.973643,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "automation/skills/spike-wrap-up/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/spike-wrap-up/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.953003,
-        "exact_payload": false
-      }
-    },
-    {
       "path": "automation/web/agent-browser/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/agent-browser/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.995937,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "automation/web/web-perf/LICENSE",
-      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "sha256": "014bb31e83d5c2e76aea1cc6e82217346ab41362f32cb355ad0f5c10aa0aeaff",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/cloudflare/skills/86505e44f87d801aa1864a3c4109e9a8ae5c409f/LICENSE",
-        "commit": "86505e44f87d801aa1864a3c4109e9a8ae5c409f"
+        "url": "https://raw.githubusercontent.com/vercel-labs/agent-browser/1db5fe0ee5fb66edeed895fff9f562276d8329ee/LICENSE",
+        "commit": "1db5fe0ee5fb66edeed895fff9f562276d8329ee"
       }
     },
     {
-      "path": "automation/workflows/create-workflow/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
+      "path": "automation/web/scrapling-official/LICENSE.txt",
+      "sha256": "5c782ef0346e4fbfe0dc76fd435f181a0f1e4a1a7a6b13c169c6e74314ff5964",
       "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/create-workflow/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.996969,
-        "exact_payload": false
+        "kind": "github-skill-notice",
+        "url": "https://raw.githubusercontent.com/D4Vinci/Scrapling/0812bf13ba0461d3fc814f964ff7bc87e7e77f99/agent-skill/Scrapling-Skill/LICENSE.txt",
+        "commit": "0812bf13ba0461d3fc814f964ff7bc87e7e77f99"
       }
     },
     {
@@ -115,8 +33,8 @@
       "sha256": "7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/fb98e593612dee2cec36847666671dba502e60aa/LICENSE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/LICENSE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -124,8 +42,8 @@
       "sha256": "3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://github.com/iOfficeAI/OfficeCLI/blob/fb98e593612dee2cec36847666671dba502e60aa/NOTICE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/NOTICE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -133,8 +51,8 @@
       "sha256": "7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/fb98e593612dee2cec36847666671dba502e60aa/LICENSE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/LICENSE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -142,8 +60,8 @@
       "sha256": "3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://github.com/iOfficeAI/OfficeCLI/blob/fb98e593612dee2cec36847666671dba502e60aa/NOTICE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/NOTICE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -151,8 +69,8 @@
       "sha256": "7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/fb98e593612dee2cec36847666671dba502e60aa/LICENSE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/LICENSE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -160,8 +78,8 @@
       "sha256": "3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://github.com/iOfficeAI/OfficeCLI/blob/fb98e593612dee2cec36847666671dba502e60aa/NOTICE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/NOTICE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -169,8 +87,8 @@
       "sha256": "7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/fb98e593612dee2cec36847666671dba502e60aa/LICENSE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/LICENSE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -178,8 +96,8 @@
       "sha256": "3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://github.com/iOfficeAI/OfficeCLI/blob/fb98e593612dee2cec36847666671dba502e60aa/NOTICE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/NOTICE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -187,8 +105,8 @@
       "sha256": "7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/fb98e593612dee2cec36847666671dba502e60aa/LICENSE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/LICENSE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -196,8 +114,8 @@
       "sha256": "3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://github.com/iOfficeAI/OfficeCLI/blob/fb98e593612dee2cec36847666671dba502e60aa/NOTICE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/NOTICE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -205,8 +123,8 @@
       "sha256": "7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/fb98e593612dee2cec36847666671dba502e60aa/LICENSE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/LICENSE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -214,8 +132,8 @@
       "sha256": "3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://github.com/iOfficeAI/OfficeCLI/blob/fb98e593612dee2cec36847666671dba502e60aa/NOTICE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/NOTICE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -223,8 +141,8 @@
       "sha256": "7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/fb98e593612dee2cec36847666671dba502e60aa/LICENSE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/LICENSE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -232,8 +150,8 @@
       "sha256": "3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://github.com/iOfficeAI/OfficeCLI/blob/fb98e593612dee2cec36847666671dba502e60aa/NOTICE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/NOTICE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -241,8 +159,8 @@
       "sha256": "7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/fb98e593612dee2cec36847666671dba502e60aa/LICENSE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/LICENSE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -250,8 +168,8 @@
       "sha256": "3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://github.com/iOfficeAI/OfficeCLI/blob/fb98e593612dee2cec36847666671dba502e60aa/NOTICE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/NOTICE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -259,8 +177,8 @@
       "sha256": "7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/fb98e593612dee2cec36847666671dba502e60aa/LICENSE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/LICENSE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -268,8 +186,8 @@
       "sha256": "3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://github.com/iOfficeAI/OfficeCLI/blob/fb98e593612dee2cec36847666671dba502e60aa/NOTICE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/NOTICE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -277,8 +195,8 @@
       "sha256": "7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/fb98e593612dee2cec36847666671dba502e60aa/LICENSE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/LICENSE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -286,8 +204,8 @@
       "sha256": "3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://github.com/iOfficeAI/OfficeCLI/blob/fb98e593612dee2cec36847666671dba502e60aa/NOTICE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/NOTICE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -295,8 +213,8 @@
       "sha256": "7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/fb98e593612dee2cec36847666671dba502e60aa/LICENSE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/LICENSE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -304,39 +222,8 @@
       "sha256": "3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://github.com/iOfficeAI/OfficeCLI/blob/fb98e593612dee2cec36847666671dba502e60aa/NOTICE",
-        "commit": "fb98e593612dee2cec36847666671dba502e60aa"
-      }
-    },
-    {
-      "path": "engineering/api/api-design/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/api-design/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.98198,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "engineering/communication/cavecrew/LICENSE",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/81958ad82f2e2da4417778f81f8a3c838d81b798/LICENSE",
-        "commit": "81958ad82f2e2da4417778f81f8a3c838d81b798"
-      }
-    },
-    {
-      "path": "engineering/communication/cavecrew/NOTICE",
-      "sha256": "20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/81958ad82f2e2da4417778f81f8a3c838d81b798/NOTICE",
-        "commit": "81958ad82f2e2da4417778f81f8a3c838d81b798"
+        "url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/257d8763d4ef5d464d998380c044dcf9866b094a/NOTICE",
+        "commit": "257d8763d4ef5d464d998380c044dcf9866b094a"
       }
     },
     {
@@ -344,35 +231,17 @@
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/81958ad82f2e2da4417778f81f8a3c838d81b798/LICENSE",
-        "commit": "81958ad82f2e2da4417778f81f8a3c838d81b798"
+        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/LICENSE",
+        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
       }
     },
     {
       "path": "engineering/communication/caveman-commit/NOTICE",
-      "sha256": "20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
+      "sha256": "14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/81958ad82f2e2da4417778f81f8a3c838d81b798/NOTICE",
-        "commit": "81958ad82f2e2da4417778f81f8a3c838d81b798"
-      }
-    },
-    {
-      "path": "engineering/communication/caveman-compress/LICENSE",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/81958ad82f2e2da4417778f81f8a3c838d81b798/LICENSE",
-        "commit": "81958ad82f2e2da4417778f81f8a3c838d81b798"
-      }
-    },
-    {
-      "path": "engineering/communication/caveman-compress/NOTICE",
-      "sha256": "20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/81958ad82f2e2da4417778f81f8a3c838d81b798/NOTICE",
-        "commit": "81958ad82f2e2da4417778f81f8a3c838d81b798"
+        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/NOTICE",
+        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
       }
     },
     {
@@ -380,17 +249,17 @@
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/81958ad82f2e2da4417778f81f8a3c838d81b798/LICENSE",
-        "commit": "81958ad82f2e2da4417778f81f8a3c838d81b798"
+        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/LICENSE",
+        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
       }
     },
     {
       "path": "engineering/communication/caveman-help/NOTICE",
-      "sha256": "20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
+      "sha256": "14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/81958ad82f2e2da4417778f81f8a3c838d81b798/NOTICE",
-        "commit": "81958ad82f2e2da4417778f81f8a3c838d81b798"
+        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/NOTICE",
+        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
       }
     },
     {
@@ -398,17 +267,17 @@
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/81958ad82f2e2da4417778f81f8a3c838d81b798/LICENSE",
-        "commit": "81958ad82f2e2da4417778f81f8a3c838d81b798"
+        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/LICENSE",
+        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
       }
     },
     {
       "path": "engineering/communication/caveman-review/NOTICE",
-      "sha256": "20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
+      "sha256": "14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/81958ad82f2e2da4417778f81f8a3c838d81b798/NOTICE",
-        "commit": "81958ad82f2e2da4417778f81f8a3c838d81b798"
+        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/NOTICE",
+        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
       }
     },
     {
@@ -416,17 +285,17 @@
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/81958ad82f2e2da4417778f81f8a3c838d81b798/LICENSE",
-        "commit": "81958ad82f2e2da4417778f81f8a3c838d81b798"
+        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/LICENSE",
+        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
       }
     },
     {
       "path": "engineering/communication/caveman-stats/NOTICE",
-      "sha256": "20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
+      "sha256": "14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/81958ad82f2e2da4417778f81f8a3c838d81b798/NOTICE",
-        "commit": "81958ad82f2e2da4417778f81f8a3c838d81b798"
+        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/NOTICE",
+        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
       }
     },
     {
@@ -434,160 +303,35 @@
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/81958ad82f2e2da4417778f81f8a3c838d81b798/LICENSE",
-        "commit": "81958ad82f2e2da4417778f81f8a3c838d81b798"
+        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/LICENSE",
+        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
       }
     },
     {
       "path": "engineering/communication/caveman/NOTICE",
-      "sha256": "20112dc6e62e91da4f03c29fd10cfa41743a9c526389fdf1396c3649c18216fc",
+      "sha256": "14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/81958ad82f2e2da4417778f81f8a3c838d81b798/NOTICE",
-        "commit": "81958ad82f2e2da4417778f81f8a3c838d81b798"
-      }
-    },
-    {
-      "path": "engineering/debugging/debug-like-expert/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/debug-like-expert/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 1.0,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "engineering/dependencies/dependency-upgrade/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/dependency-upgrade/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.99069,
-        "exact_payload": false
+        "url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/41d4d9afb04a62a4ced3285326998b44895493b1/NOTICE",
+        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1"
       }
     },
     {
       "path": "engineering/design/design-an-interface/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/design-an-interface/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.975641,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "engineering/github/github-workflows/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/github-workflows/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 1.0,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "engineering/github/github-workflows/references/gh/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/github-workflows/references/gh/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.967476,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "engineering/mcp/create-mcp-server/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/create-mcp-server/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.979729,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "engineering/observability/observability/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/observability/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.987505,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "engineering/performance/code-optimizer/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/code-optimizer/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.955587,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "engineering/planning/decompose-into-slices/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/decompose-into-slices/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.9166,
-        "exact_payload": false
+        "kind": "github-root-notice",
+        "url": "https://raw.githubusercontent.com/mattpocock/skills/383b6a06d59c4ce0ffcb14112bfd91265a86cf91/LICENSE",
+        "commit": "383b6a06d59c4ce0ffcb14112bfd91265a86cf91"
       }
     },
     {
       "path": "engineering/planning/grill-me/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/grill-me/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.969174,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "engineering/planning/write-milestone-brief/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/write-milestone-brief/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.967382,
-        "exact_payload": false
+        "kind": "github-root-notice",
+        "url": "https://raw.githubusercontent.com/mattpocock/skills/62f43a18177be6ec82da242e59ffbc490a4c22ea/LICENSE",
+        "commit": "62f43a18177be6ec82da242e59ffbc490a4c22ea"
       }
     },
     {
@@ -595,8 +339,8 @@
       "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/dietrichgebert/ponytail/16352ac229eb08a9598dcae48fe9f2b342567d86/LICENSE",
-        "commit": "16352ac229eb08a9598dcae48fe9f2b342567d86"
+        "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/7801d061243d7b753bad0e0b3c057cd250b11755/LICENSE",
+        "commit": "7801d061243d7b753bad0e0b3c057cd250b11755"
       }
     },
     {
@@ -604,8 +348,8 @@
       "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/dietrichgebert/ponytail/16352ac229eb08a9598dcae48fe9f2b342567d86/LICENSE",
-        "commit": "16352ac229eb08a9598dcae48fe9f2b342567d86"
+        "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/7801d061243d7b753bad0e0b3c057cd250b11755/LICENSE",
+        "commit": "7801d061243d7b753bad0e0b3c057cd250b11755"
       }
     },
     {
@@ -613,8 +357,8 @@
       "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/dietrichgebert/ponytail/16352ac229eb08a9598dcae48fe9f2b342567d86/LICENSE",
-        "commit": "16352ac229eb08a9598dcae48fe9f2b342567d86"
+        "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/7801d061243d7b753bad0e0b3c057cd250b11755/LICENSE",
+        "commit": "7801d061243d7b753bad0e0b3c057cd250b11755"
       }
     },
     {
@@ -622,8 +366,8 @@
       "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/dietrichgebert/ponytail/16352ac229eb08a9598dcae48fe9f2b342567d86/LICENSE",
-        "commit": "16352ac229eb08a9598dcae48fe9f2b342567d86"
+        "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/7801d061243d7b753bad0e0b3c057cd250b11755/LICENSE",
+        "commit": "7801d061243d7b753bad0e0b3c057cd250b11755"
       }
     },
     {
@@ -631,8 +375,8 @@
       "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/dietrichgebert/ponytail/16352ac229eb08a9598dcae48fe9f2b342567d86/LICENSE",
-        "commit": "16352ac229eb08a9598dcae48fe9f2b342567d86"
+        "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/7801d061243d7b753bad0e0b3c057cd250b11755/LICENSE",
+        "commit": "7801d061243d7b753bad0e0b3c057cd250b11755"
       }
     },
     {
@@ -640,8 +384,8 @@
       "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/dietrichgebert/ponytail/16352ac229eb08a9598dcae48fe9f2b342567d86/LICENSE",
-        "commit": "16352ac229eb08a9598dcae48fe9f2b342567d86"
+        "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/7801d061243d7b753bad0e0b3c057cd250b11755/LICENSE",
+        "commit": "7801d061243d7b753bad0e0b3c057cd250b11755"
       }
     },
     {
@@ -654,94 +398,30 @@
       }
     },
     {
+      "path": "engineering/practices/schematic/LICENSE",
+      "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
+      "origin": {
+        "kind": "github-root-notice",
+        "url": "https://raw.githubusercontent.com/blader/schematic/297fb73e99aa4bccdb228b61252034182fdb4252/LICENSE",
+        "commit": "297fb73e99aa4bccdb228b61252034182fdb4252"
+      }
+    },
+    {
       "path": "engineering/quality/best-practices/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
+      "sha256": "c122223ac43e86421958e18623979942c21b642951e2e3736dcb63eff13587c3",
       "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/best-practices/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 1.0,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "engineering/quality/lint/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/lint/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 1.0,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "engineering/quality/review/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/review/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 1.0,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "engineering/quality/verify-before-complete/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/verify-before-complete/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 1.0,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "engineering/security/security-review/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/security-review/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.987817,
-        "exact_payload": false
+        "kind": "github-root-notice",
+        "url": "https://raw.githubusercontent.com/addyosmani/web-quality-skills/afa8da942115f2961fdbfa80807ea0b232ff6c00/LICENSE",
+        "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00"
       }
     },
     {
       "path": "engineering/testing/tdd/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/tdd/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.986418,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "engineering/testing/test/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/test/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 1.0,
-        "exact_payload": false
+        "kind": "github-root-notice",
+        "url": "https://raw.githubusercontent.com/mattpocock/skills/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE",
+        "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
       }
     },
     {
@@ -826,44 +506,21 @@
       }
     },
     {
-      "path": "frontend/design/design-taste-frontend-v1/LICENSE",
-      "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/f624f37a8c650b9cc550253104925efe4c8de246/LICENSE",
-        "commit": "f624f37a8c650b9cc550253104925efe4c8de246"
-      }
-    },
-    {
       "path": "frontend/design/design-taste-frontend/LICENSE",
       "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/f624f37a8c650b9cc550253104925efe4c8de246/LICENSE",
-        "commit": "f624f37a8c650b9cc550253104925efe4c8de246"
-      }
-    },
-    {
-      "path": "frontend/design/frontend-design/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "npm-package-root-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/frontend-design/SKILL.md",
-        "skill_sha256": "3dc8886d38b6470dfb70ab037db15a6ce48e167339692475086f73a1c8f2a8ac"
+        "url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/952435f63acece7d2fcb4b4d3c1786c1c43603e0/LICENSE",
+        "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0"
       }
     },
     {
       "path": "frontend/design/frontend-design/LICENSE.txt",
       "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
       "origin": {
-        "kind": "modified-github-derivative-notice",
-        "url": "https://raw.githubusercontent.com/anthropics/skills/00756142ab04c82a447693cf373c4e0c554d1005/skills/frontend-design/LICENSE.txt",
-        "commit": "00756142ab04c82a447693cf373c4e0c554d1005",
-        "git_blob": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
-        "verified_skill_path": "skills/frontend-design/SKILL.md",
-        "comparison": "SKILL differs by three blank lines only; GSD root MIT is separate package attribution"
+        "kind": "github-skill-notice",
+        "url": "https://raw.githubusercontent.com/anthropics/skills/6e83444ffacecd38b93d1be8381967de84a427f6/skills/frontend-design/LICENSE.txt",
+        "commit": "6e83444ffacecd38b93d1be8381967de84a427f6"
       }
     },
     {
@@ -885,25 +542,7 @@
       }
     },
     {
-      "path": "frontend/design/image-to-code/LICENSE",
-      "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/f624f37a8c650b9cc550253104925efe4c8de246/LICENSE",
-        "commit": "f624f37a8c650b9cc550253104925efe4c8de246"
-      }
-    },
-    {
       "path": "frontend/design/imagegen-frontend-mobile/LICENSE",
-      "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/f624f37a8c650b9cc550253104925efe4c8de246/LICENSE",
-        "commit": "f624f37a8c650b9cc550253104925efe4c8de246"
-      }
-    },
-    {
-      "path": "frontend/design/imagegen-frontend-web/LICENSE",
       "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
       "origin": {
         "kind": "github-root-notice",
@@ -922,15 +561,11 @@
     },
     {
       "path": "frontend/design/make-interfaces-feel-better/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
+      "sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
       "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/make-interfaces-feel-better/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.98803,
-        "exact_payload": false
+        "kind": "github-root-notice",
+        "url": "https://raw.githubusercontent.com/jakubkrehel/make-interfaces-feel-better/7e2fab591128e6d41fa03e04f4a4926136c0b3cf/LICENSE",
+        "commit": "7e2fab591128e6d41fa03e04f4a4926136c0b3cf"
       }
     },
     {
@@ -952,184 +587,48 @@
       }
     },
     {
-      "path": "frontend/design/stitch-design-taste/LICENSE",
-      "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+      "path": "frontend/design/userinterface-wiki/LICENSE",
+      "sha256": "ff634da67949f51c25fd17e1908b06a704f31884d15c568f23ea78ced63e3aa3",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/f624f37a8c650b9cc550253104925efe4c8de246/LICENSE",
-        "commit": "f624f37a8c650b9cc550253104925efe4c8de246"
-      }
-    },
-    {
-      "path": "frontend/design/userinterface-wiki/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/userinterface-wiki/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 1.0,
-        "exact_payload": false
+        "url": "https://raw.githubusercontent.com/raphaelsalaja/userinterface-wiki/256a954080c8bcf1b1ceb1e2a4079d1f24cf593a/license.md",
+        "commit": "256a954080c8bcf1b1ceb1e2a4079d1f24cf593a"
       }
     },
     {
       "path": "frontend/performance/core-web-vitals/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
+      "sha256": "c122223ac43e86421958e18623979942c21b642951e2e3736dcb63eff13587c3",
       "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/core-web-vitals/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 1.0,
-        "exact_payload": false
+        "kind": "github-root-notice",
+        "url": "https://raw.githubusercontent.com/addyosmani/web-quality-skills/afa8da942115f2961fdbfa80807ea0b232ff6c00/LICENSE",
+        "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00"
       }
     },
     {
       "path": "frontend/quality/accessibility/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
+      "sha256": "c122223ac43e86421958e18623979942c21b642951e2e3736dcb63eff13587c3",
       "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/accessibility/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 1.0,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "frontend/quality/web-design-guidelines/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/web-design-guidelines/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 1.0,
-        "exact_payload": false
+        "kind": "github-root-notice",
+        "url": "https://raw.githubusercontent.com/addyosmani/web-quality-skills/afa8da942115f2961fdbfa80807ea0b232ff6c00/LICENSE",
+        "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00"
       }
     },
     {
       "path": "frontend/quality/web-quality-audit/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/web-quality-audit/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 1.0,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "frontend/react/react-best-practices/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/react-best-practices/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 1.0,
-        "exact_payload": false
-      }
-    },
-    {
-      "path": "platforms/cloudflare/agents-sdk/LICENSE",
-      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "sha256": "c122223ac43e86421958e18623979942c21b642951e2e3736dcb63eff13587c3",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/cloudflare/skills/86505e44f87d801aa1864a3c4109e9a8ae5c409f/LICENSE",
-        "commit": "86505e44f87d801aa1864a3c4109e9a8ae5c409f"
+        "url": "https://raw.githubusercontent.com/addyosmani/web-quality-skills/afa8da942115f2961fdbfa80807ea0b232ff6c00/LICENSE",
+        "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00"
       }
     },
     {
-      "path": "platforms/cloudflare/cloudflare-email-service/LICENSE",
-      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "path": "writing/deslop-zh/LICENSE",
+      "sha256": "0b845fa01e1c41c56e6aece5a5fe0abc42d03f47e2f05ada36a115fa21bee98a",
       "origin": {
         "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/cloudflare/skills/86505e44f87d801aa1864a3c4109e9a8ae5c409f/LICENSE",
-        "commit": "86505e44f87d801aa1864a3c4109e9a8ae5c409f"
-      }
-    },
-    {
-      "path": "platforms/cloudflare/cloudflare-one-migrations/LICENSE",
-      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/cloudflare/skills/86505e44f87d801aa1864a3c4109e9a8ae5c409f/LICENSE",
-        "commit": "86505e44f87d801aa1864a3c4109e9a8ae5c409f"
-      }
-    },
-    {
-      "path": "platforms/cloudflare/cloudflare-one/LICENSE",
-      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/cloudflare/skills/86505e44f87d801aa1864a3c4109e9a8ae5c409f/LICENSE",
-        "commit": "86505e44f87d801aa1864a3c4109e9a8ae5c409f"
-      }
-    },
-    {
-      "path": "platforms/cloudflare/cloudflare/LICENSE",
-      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/cloudflare/skills/86505e44f87d801aa1864a3c4109e9a8ae5c409f/LICENSE",
-        "commit": "86505e44f87d801aa1864a3c4109e9a8ae5c409f"
-      }
-    },
-    {
-      "path": "platforms/cloudflare/durable-objects/LICENSE",
-      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/cloudflare/skills/86505e44f87d801aa1864a3c4109e9a8ae5c409f/LICENSE",
-        "commit": "86505e44f87d801aa1864a3c4109e9a8ae5c409f"
-      }
-    },
-    {
-      "path": "platforms/cloudflare/turnstile-spin/LICENSE",
-      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/cloudflare/skills/86505e44f87d801aa1864a3c4109e9a8ae5c409f/LICENSE",
-        "commit": "86505e44f87d801aa1864a3c4109e9a8ae5c409f"
-      }
-    },
-    {
-      "path": "platforms/cloudflare/workers-best-practices/LICENSE",
-      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/cloudflare/skills/86505e44f87d801aa1864a3c4109e9a8ae5c409f/LICENSE",
-        "commit": "86505e44f87d801aa1864a3c4109e9a8ae5c409f"
-      }
-    },
-    {
-      "path": "platforms/cloudflare/wrangler/LICENSE",
-      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
-      "origin": {
-        "kind": "github-root-notice",
-        "url": "https://raw.githubusercontent.com/cloudflare/skills/86505e44f87d801aa1864a3c4109e9a8ae5c409f/LICENSE",
-        "commit": "86505e44f87d801aa1864a3c4109e9a8ae5c409f"
-      }
-    },
-    {
-      "path": "writing/documentation/write-docs/LICENSE",
-      "sha256": "3a160aec61eeb28e75e8017346ee190db07986a09c4bd72555cc706f1d99e27e",
-      "origin": {
-        "kind": "modified-package-derivative-notice",
-        "package": "@opengsd/gsd-pi",
-        "version": "1.22.0",
-        "verified_skill_path": "src/resources/skills/write-docs/SKILL.md",
-        "comparison": "blank-line-normalized text similarity",
-        "similarity": 0.975895,
-        "exact_payload": false
+        "url": "https://raw.githubusercontent.com/ninehills/public-skills/410a77cfe05797f6c22ea140b46c07a63941ed8e/LICENSE",
+        "commit": "410a77cfe05797f6c22ea140b46c07a63941ed8e"
       }
     }
   ]

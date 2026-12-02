@@ -7,6 +7,11 @@ import unittest
 from unittest.mock import patch
 from pathlib import Path
 
+if __package__:
+    from .support import symlink_or_skip
+else:
+    from support import symlink_or_skip
+
 SCRIPT = Path(__file__).resolve().parents[1] / 'scripts' / 'sync_skills.py'
 spec = importlib.util.spec_from_file_location('sync_skills', SCRIPT)
 module = importlib.util.module_from_spec(spec)
@@ -26,9 +31,11 @@ class SyncPreflightTests(unittest.TestCase):
         self.config = {'sources': {'skills': str(self.root)}, 'mode': 'merge', 'target_naming': 'standard', 'targets': {'codex': {'skills': {'path': str(self.target)}}}}
         self.manifest = [{'name': 'safe', 'path': 'group/safe/SKILL.md'}]
 
-    def test_absent_or_correct_link_passes(self):
+    def test_absent_target_entry_passes(self):
         module.check_targets(self.config, self.root, self.manifest)
-        (self.target / 'safe').symlink_to(self.skill)
+
+    def test_correct_link_passes(self):
+        symlink_or_skip(self.target / 'safe', self.skill, directory=True)
         module.check_targets(self.config, self.root, self.manifest)
 
     def test_local_directory_blocks(self):
@@ -37,22 +44,22 @@ class SyncPreflightTests(unittest.TestCase):
             module.check_targets(self.config, self.root, self.manifest)
 
     def test_foreign_link_blocks(self):
-        (self.target / 'safe').symlink_to(self.base)
+        symlink_or_skip(self.target / 'safe', self.base, directory=True)
         with self.assertRaisesRegex(ValueError, 'collision'):
             module.check_targets(self.config, self.root, self.manifest)
 
     def test_broken_unmanaged_link_blocks(self):
-        (self.target / 'orphan').symlink_to(self.base / 'missing')
+        symlink_or_skip(self.target / 'orphan', self.base / 'missing', directory=True)
         with self.assertRaisesRegex(ValueError, 'unmanaged broken'):
             module.check_targets(self.config, self.root, self.manifest)
 
     def test_managed_broken_source_link_can_be_pruned(self):
-        (self.target / 'orphan').symlink_to(self.root / 'gone')
+        symlink_or_skip(self.target / 'orphan', self.root / 'gone', directory=True)
         (self.target / '.skillshare-manifest.json').write_text(json.dumps({'managed': {'orphan': 'symlink'}}))
         module.check_targets(self.config, self.root, self.manifest)
 
     def test_obsolete_managed_external_live_link_blocks(self):
-        (self.target / 'obsolete').symlink_to(self.base)
+        symlink_or_skip(self.target / 'obsolete', self.base, directory=True)
         (self.target / '.skillshare-manifest.json').write_text(json.dumps({'managed': {'obsolete': 'symlink'}}))
         with self.assertRaisesRegex(ValueError, 'obsolete managed'):
             module.check_targets(self.config, self.root, self.manifest)
@@ -63,16 +70,20 @@ class SyncPreflightTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'obsolete managed'):
             module.check_targets(self.config, self.root, self.manifest)
 
-    def test_pinned_binary_and_version(self):
+    def test_pinned_binary_version_is_required(self):
+        binary = self.base / 'pinned'
+        binary.touch()
+        with patch.object(module.subprocess, 'check_output', return_value='skillshare v9.0.0\n'):
+            with self.assertRaisesRegex(ValueError, 'version'):
+                module.check_binary(binary, binary)
+
+    def test_pinned_binary_symlink_resolves_to_binary(self):
         binary = self.base / 'pinned'
         binary.touch()
         entry = self.base / 'entry'
-        entry.symlink_to(binary)
+        symlink_or_skip(entry, binary)
         with patch.object(module.subprocess, 'check_output', return_value='skillshare v0.35.0\n'):
             self.assertEqual(module.check_binary(entry, binary), binary)
-        with patch.object(module.subprocess, 'check_output', return_value='skillshare v9.0.0\n'):
-            with self.assertRaisesRegex(ValueError, 'version'):
-                module.check_binary(entry, binary)
 
     def test_unexpected_binary_path_blocks_before_execution(self):
         binary = self.base / 'wrong'
@@ -83,7 +94,7 @@ class SyncPreflightTests(unittest.TestCase):
             execute.assert_not_called()
 
     def test_sync_uses_dedicated_skills_source(self):
-        repository = next(parent for parent in SCRIPT.resolve().parents if (parent / '.git').exists())
+        repository = SCRIPT.parents[2]
         self.assertEqual(module.SOURCE_ROOT, repository / 'skills')
         self.assertTrue(module.SOURCE_ROOT.is_dir())
 

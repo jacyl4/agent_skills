@@ -7,6 +7,11 @@ import tempfile
 import unittest
 from pathlib import Path
 
+if __package__:
+    from .support import symlink_or_skip
+else:
+    from support import symlink_or_skip
+
 
 SCRIPT = Path(__file__).parents[1] / "scripts" / "validate_skills.py"
 
@@ -129,7 +134,7 @@ class ValidateSkillsTests(unittest.TestCase):
         external = self.root.parent / f"{self.root.name}-external"
         try:
             write_skill(external, "linked-skill", "name: linked-skill\ndescription: External")
-            (self.root / "linked-source").symlink_to(external, target_is_directory=True)
+            symlink_or_skip(self.root / "linked-source", external, directory=True)
             write_skill(self.root, "local", "name: local\ndescription: Local")
 
             manifest = self.validator.validate_repository(self.root)
@@ -172,9 +177,8 @@ class ValidateSkillsTests(unittest.TestCase):
         )
         self.assertEqual(result.returncode, 0, result.stderr)
         manifest = json.loads(result.stdout)
-        repository = next(parent for parent in SCRIPT.resolve().parents if (parent / ".git").exists())
-        source = repository / "skills"
-        expected = {str(path.relative_to(source)) for path in source.rglob("SKILL.md")}
+        source = SCRIPT.parents[2] / "skills"
+        expected = {path.relative_to(source).as_posix() for path in source.rglob("SKILL.md")}
         self.assertTrue(expected)
         self.assertEqual({row["path"] for row in manifest}, expected)
         self.assertNotIn("fixture", {row["name"] for row in manifest})
@@ -201,19 +205,29 @@ class ValidateSkillsTests(unittest.TestCase):
         self.assert_validation_error("verified license/notice changed")
         self.assertEqual(notice.read_text(), "Changed notice")
 
-    def test_notice_escape_symlink_and_invalid_manifest_block(self):
-        notice, record = self._notice_fixture()
+    def test_symlinked_notice_blocks(self):
+        notice, _ = self._notice_fixture()
         notice.unlink()
-        notice.symlink_to(self.root / "external")
+        symlink_or_skip(notice, self.root / "external")
         self.assert_validation_error("verified license/notice is missing")
+
+    def test_notice_manifest_path_escape_blocks(self):
+        _, record = self._notice_fixture()
         record["path"] = "../outside/LICENSE"
         (self.root / ".license-manifest.json").write_text(
             json.dumps({"version": 1, "files": [record]}))
         self.assert_validation_error("notice path escapes")
+
+    def test_malformed_notice_manifest_blocks(self):
+        self._notice_fixture()
         (self.root / ".license-manifest.json").write_text("{broken")
         self.assert_validation_error(".license-manifest.json")
-        (self.root / ".license-manifest.json").unlink()
-        (self.root / ".license-manifest.json").symlink_to(self.root / "missing-manifest")
+
+    def test_symlinked_notice_manifest_blocks(self):
+        self._notice_fixture()
+        manifest = self.root / ".license-manifest.json"
+        manifest.unlink()
+        symlink_or_skip(manifest, self.root / "missing-manifest")
         self.assert_validation_error("notice manifest must be a regular file")
 
     def test_explicit_license_reference_requires_real_file(self):
@@ -222,8 +236,13 @@ class ValidateSkillsTests(unittest.TestCase):
         notice = self.root / "sample/LICENSE.txt"
         notice.write_text("Verified upstream terms")
         self.assertEqual(len(self.validator.validate_repository(self.root)), 1)
-        notice.unlink()
-        notice.symlink_to(self.root / "elsewhere")
+
+    def test_explicit_license_reference_rejects_symlink(self):
+        write_skill(self.root, "sample", "name: sample\ndescription: Valid\nlicense: Complete terms in LICENSE.txt")
+        notice = self.root / "sample/LICENSE.txt"
+        other_file = notice.with_name("other-license.txt")
+        other_file.write_text("Verified upstream terms")
+        symlink_or_skip(notice, other_file)
         self.assert_validation_error("referenced license file is missing or unsafe")
 
     def test_rejects_repository_without_skills(self):

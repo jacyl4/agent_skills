@@ -1,8 +1,14 @@
 import importlib.util
 from pathlib import Path
+import stat
 import tempfile
 import unittest
 import yaml
+
+if __package__:
+    from .support import symlink_or_skip
+else:
+    from support import symlink_or_skip
 
 spec = importlib.util.spec_from_file_location("collector", Path(__file__).parents[1] / "scripts/collect_local_skills.py")
 collector = importlib.util.module_from_spec(spec)
@@ -24,17 +30,20 @@ class CollectionTests(unittest.TestCase):
         self.expected = collector.fingerprint(self.source)
 
     def test_preserves_payload_modes_and_original(self):
+        source_mode = stat.S_IMODE((self.source / "run.sh").stat().st_mode)
         collector.copy_reviewed(self.source, self.destination, self.expected)
         self.assertEqual(collector.fingerprint(self.destination), self.expected)
         self.assertEqual(collector.fingerprint(self.source), self.expected)
-        self.assertEqual((self.destination / "run.sh").stat().st_mode & 0o777, 0o755)
+        self.assertEqual(stat.S_IMODE((self.destination / "run.sh").stat().st_mode), source_mode)
 
-    def test_never_overwrites_existing_or_broken_destination(self):
+    def test_never_overwrites_existing_destination(self):
         self.destination.mkdir(parents=True)
         with self.assertRaisesRegex(ValueError, "already exists"):
             collector.copy_reviewed(self.source, self.destination, self.expected)
-        self.destination.rmdir()
-        self.destination.symlink_to(self.root / "missing")
+
+    def test_never_overwrites_broken_destination(self):
+        self.destination.parent.mkdir(parents=True)
+        symlink_or_skip(self.destination, self.root / "missing", directory=True)
         with self.assertRaisesRegex(ValueError, "already exists"):
             collector.copy_reviewed(self.source, self.destination, self.expected)
 
@@ -45,7 +54,7 @@ class CollectionTests(unittest.TestCase):
         self.assertFalse(self.destination.exists())
 
     def test_links_require_review_and_do_not_get_dereferenced(self):
-        (self.source / "escape").symlink_to(self.root)
+        symlink_or_skip(self.source / "escape", self.root, directory=True)
         with self.assertRaisesRegex(ValueError, "symlink"):
             collector.fingerprint(self.source)
 

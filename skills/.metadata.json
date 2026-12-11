@@ -48,60 +48,6 @@
         "SKILL.md": "sha256:7d46deeb0101e84f8d70fd2e5cd18e3b6017edfb973607ff23e95e22c92ce73e"
       }
     },
-    "automation/web/qweb-bridge": {
-      "source": "https://github.com/hu-qi/QWebBridge/packages/skill/qweb-bridge",
-      "type": "github-subdir",
-      "group": "automation/web",
-      "installed_at": "2026-12-02T20:48:08.893466+08:00",
-      "repo_url": "https://github.com/hu-qi/QWebBridge",
-      "subdir": "packages/skill/qweb-bridge",
-      "version": "066ce18",
-      "tree_hash": "afbb5ef720db11a746230996a6626b8a980aba62",
-      "commit": "066ce18a998820ab6fdd06dbb2e3fd2c3ca3c152",
-      "file_hashes": {
-        "SKILL.md": "sha256:64a17babbec4b557b266eb4789e0a01758bdec2a8f297628f0cf37cb60307625",
-        "references/operations.md": "sha256:5408a515154ce9e9e657c703fab0b2a076c1ed2e884ba4471fbc4abfe14b0058",
-        "scripts/screenshot.sh": "sha256:0001d4bd1982c93ebc474a8535cbe332b93f137395b3fa4f2fb788a501524776"
-      }
-    },
-    "automation/web/scrapling-official": {
-      "source": "https://github.com/D4Vinci/Scrapling/agent-skill/Scrapling-Skill",
-      "type": "github-subdir",
-      "group": "automation/web",
-      "installed_at": "2026-12-02T20:48:08.893466+08:00",
-      "repo_url": "https://github.com/D4Vinci/Scrapling",
-      "subdir": "agent-skill/Scrapling-Skill",
-      "version": "0812bf1",
-      "tree_hash": "ebe2e552876f1c8b26613662fa98ef3c87012e65",
-      "commit": "0812bf13ba0461d3fc814f964ff7bc87e7e77f99",
-      "file_hashes": {
-        "LICENSE.txt": "sha256:5c782ef0346e4fbfe0dc76fd435f181a0f1e4a1a7a6b13c169c6e74314ff5964",
-        "SKILL.md": "sha256:d0ecce9a3bf6f82d9b9eb90d8b114eb2ad2d6988b6f4e938e4577a7041102984",
-        "examples/01_fetcher_session.py": "sha256:05fdb45c20a304f0fc8c979eabe7eb78b467951219be7b0a6a45d44c05b3ff68",
-        "examples/02_browser_session.py": "sha256:786c2925550d36f0cfb84c0d53736ada24e7a5b6c0e0ad3f043a46d27a0dee33",
-        "examples/03_stealthy_session.py": "sha256:a461dd666b82ce478e4bfdb966724d1c1b8807a3a10ce6b918d449c4d553bd4d",
-        "examples/04_spider.py": "sha256:2a899a24ebc827bec0b395f60d276813a99d27575255d28ede30e2cce38beac7",
-        "examples/README.md": "sha256:cec4abefc94c386e182d1c993d901bc9eda3989c9fe5d309c2cd4ab3e8294724",
-        "references/building-rag-systems.md": "sha256:6caf201c1e3bc55071f950457db8a40b93afb3395de98c435e30a426b8055a99",
-        "references/fetching/choosing.md": "sha256:a2aeeca0f256e2ded491311c5b1e8f90a5108637d12c999760ea9aac74c27e45",
-        "references/fetching/static.md": "sha256:782785aeec3abb641a659f889f3608d0e3d26a288ba9ff1587846fd1b32eb836",
-        "references/fetching/stealthy.md": "sha256:0f726f197097796be2267e163a89760bc56023736f69d3b2e5d1f71a46ad47b4",
-        "references/integrations/scrapy.md": "sha256:911f5524b6cb8a5cf36f6971a7794b158912cbf1afcf40f51b888a539b51186d",
-        "references/mcp-server.md": "sha256:7e3586fb1bbe02c746661898886fb7708d7b57c9761680000df1d0df2d85d22e",
-        "references/migrating_from_beautifulsoup.md": "sha256:b168e29be6eb94dcb442611e003f3dc74b87a4702f631d6baef220c1400d9a48",
-        "references/parsing/adaptive.md": "sha256:ca20857787e826ff380ca6c4e9483156c3f8feecd8e2285f8a9c630330481bcb",
-        "references/parsing/main_classes.md": "sha256:d7096792810392e97d2b9f6a8c06c999944badcc935d6da73f1eec2a839bab3c",
-        "references/parsing/selection.md": "sha256:1f558ce3162d2e24f19919c11fc2600b7d2515958ddc6cf051a1bc55ca0695de",
-        "references/spiders/advanced.md": "sha256:d9ffa2dc200c14b690d825231c8f390fe269d5b456392adec1dc842e978269d3",
-        "references/spiders/architecture.md": "sha256:ac24904d1bc4867fc51656456ade695e6c2245ac34278612aa0f1a7548ae6cc9",
-        "references/spiders/generic-templates.md": "sha256:18177ecb7fe26a974bc7fb9cc0d20411f98e3e92dc7f18da78ca504361e14b11",
-        "references/spiders/getting-started.md": "sha256:2105216e14fef1176facc789599c71d5539406f3e33fb18733b2f6e9fc5e11d9",
-        "references/spiders/platform-templates.md": "sha256:0f557e46385d218b4c7976ea6763b0bb948fa2dc453b8bbf3ef33f07bf2fe88c",
-        "references/spiders/proxy-blocking.md": "sha256:12fa63415ba818b729ae23ca54de7b1920b048970f3cf37565d70a51c9d9ada9",
-        "references/spiders/requests-responses.md": "sha256:69b303b3dbc174bb1adfded3d51555b12c096f3e7c555ade51c01bd705d47a35",
-        "references/spiders/sessions.md": "sha256:a445bb5e63d42869386061c799f5908042624d77052a87d604c5ce392b60b54d"
-      }
-    },
     "engineering/communication/caveman": {
       "source": "https://github.com/JuliusBrussee/caveman/skills/caveman",
       "type": "github-subdir",
@@ -290,15 +236,14 @@
       "source": "https://github.com/mattpocock/skills/skills/engineering/tdd",
       "type": "github-subdir",
       "group": "engineering/testing",
-      "installed_at": "2026-12-02T20:48:08.893466+08:00",
-      "repo_url": "https://github.com/mattpocock/skills",
+      "installed_at": "2026-12-12T00:39:47.320839014+08:00",
+      "repo_url": "https://github.com/mattpocock/skills.git",
       "subdir": "skills/engineering/tdd",
-      "version": "fe3b143",
-      "tree_hash": "667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "version": "26fa27a",
+      "tree_hash": "c1721392e602fd19c205036c1e79a375ffca7690",
+      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
       "file_hashes": {
-        "LICENSE": "sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
-        "SKILL.md": "sha256:5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0",
+        "SKILL.md": "sha256:b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de",
         "agents/openai.yaml": "sha256:ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b",
         "mocking.md": "sha256:3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef",
         "tests.md": "sha256:859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a"
@@ -2701,14 +2646,14 @@
       "source": "https://github.com/backnotprop/pstack/skills/poteto-mode",
       "type": "github-subdir",
       "group": "pstack",
-      "installed_at": "2026-12-05T05:55:35.2454487+08:00",
+      "installed_at": "2026-12-12T00:39:25.793313+08:00",
       "repo_url": "https://github.com/backnotprop/pstack.git",
       "subdir": "skills/poteto-mode",
-      "version": "dc94ac8",
-      "tree_hash": "8c1f2b970f070d8d5d82ded9e95f932f1c086e23",
-      "commit": "dc94ac8e82547383d997359742240076e43cf474",
+      "version": "67d4f26",
+      "tree_hash": "99ee86294bac621b5d256acdecf14edaeffce20b",
+      "commit": "67d4f267d4a4c346d75fdfea0a00d278f00f7fbd",
       "file_hashes": {
-        "SKILL.md": "sha256:322e472932a322eb5d9e02f60f28d3e9907cffa162e02109581d37abb1953fd5",
+        "SKILL.md": "sha256:553fb8d5f876a7b620e179a85073809650233b3018207c57ad14e006a8491810",
         "agents/openai.yaml": "sha256:b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
         "playbooks/authoring-a-skill.md": "sha256:f1ab77d669e3b910fd94b20333b570a0d4c86ea457d01d5ed8d7ed6abb378d58",
         "playbooks/autonomous-run.md": "sha256:ff003348336b2a6b18c96e0e86cc6531847f207800c473c381c1daf1ec37d5cd",
@@ -3910,6 +3855,219 @@
         "skills/typescript-best-practices",
         "skills/unslop",
         "skills/why"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/addyosmani/web-quality-skills.git",
+      "skills": [
+        "skills/accessibility",
+        "skills/best-practices",
+        "skills/core-web-vitals",
+        "skills/performance",
+        "skills/seo",
+        "skills/web-quality-audit"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/vercel-labs/agent-browser.git",
+      "skills": [
+        "skill-data/agentcore",
+        "skill-data/core",
+        "skill-data/derive-client",
+        "skill-data/dogfood",
+        "skill-data/electron",
+        "skill-data/modern-web-guidance",
+        "skill-data/poppy",
+        "skill-data/slack",
+        "skill-data/vercel",
+        "skill-data/vercel-sandbox",
+        "skill-data/webmcp-gen",
+        "skills/agent-browser"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/Leonxlnx/taste-skill.git",
+      "branch": "f624f37a8c650b9cc550253104925efe4c8de246",
+      "skills": [
+        "skills/brandkit",
+        "skills/brutalist-skill",
+        "skills/gpt-tasteskill",
+        "skills/image-to-code-skill",
+        "skills/imagegen-frontend-mobile",
+        "skills/imagegen-frontend-web",
+        "skills/minimalist-skill",
+        "skills/output-skill",
+        "skills/redesign-skill",
+        "skills/soft-skill",
+        "skills/stitch-skill",
+        "skills/taste-skill",
+        "skills/taste-skill-v1",
+        "skills/taste-skill-v2-experimental"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/mattpocock/skills.git",
+      "branch": "383b6a06d59c4ce0ffcb14112bfd91265a86cf91",
+      "skills": [
+        "skills/caveman",
+        "skills/design-an-interface",
+        "skills/diagnose",
+        "skills/domain-model",
+        "skills/edit-article",
+        "skills/git-guardrails-claude-code",
+        "skills/github-triage",
+        "skills/grill-me",
+        "skills/improve-codebase-architecture",
+        "skills/migrate-to-shoehorn",
+        "skills/obsidian-vault",
+        "skills/qa",
+        "skills/request-refactor-plan",
+        "skills/scaffold-exercises",
+        "skills/setup-pre-commit",
+        "skills/tdd",
+        "skills/to-issues",
+        "skills/to-prd",
+        "skills/triage-issue",
+        "skills/ubiquitous-language",
+        "skills/write-a-skill",
+        "skills/zoom-out"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/ninehills/public-skills.git",
+      "skills": [
+        "better-goal",
+        "brainstorming-cn",
+        "deslop-en",
+        "deslop-zh",
+        "gpt-image-gen",
+        "herdr",
+        "jupytext",
+        "officecli",
+        "review-code",
+        "weread"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/anthropics/skills.git",
+      "skills": [
+        "skills/academy-guide",
+        "skills/algorithmic-art",
+        "skills/brand-guidelines",
+        "skills/canvas-design",
+        "skills/claude-api",
+        "skills/discernment-nudge",
+        "skills/doc-coauthoring",
+        "skills/docx",
+        "skills/frontend-design",
+        "skills/internal-comms",
+        "skills/mcp-builder",
+        "skills/pdf",
+        "skills/pptx",
+        "skills/skill-creator",
+        "skills/slack-gif-creator",
+        "skills/theme-factory",
+        "skills/web-artifacts-builder",
+        "skills/webapp-testing",
+        "skills/xlsx",
+        "template"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/mattpocock/skills.git",
+      "branch": "62f43a18177be6ec82da242e59ffbc490a4c22ea",
+      "skills": [
+        "skills/deprecated/design-an-interface",
+        "skills/deprecated/qa",
+        "skills/deprecated/request-refactor-plan",
+        "skills/deprecated/triage-issue",
+        "skills/deprecated/ubiquitous-language",
+        "skills/engineering/diagnose",
+        "skills/engineering/domain-model",
+        "skills/engineering/github-triage",
+        "skills/engineering/improve-codebase-architecture",
+        "skills/engineering/tdd",
+        "skills/engineering/to-issues",
+        "skills/engineering/to-prd",
+        "skills/engineering/zoom-out",
+        "skills/misc/git-guardrails-claude-code",
+        "skills/misc/migrate-to-shoehorn",
+        "skills/misc/scaffold-exercises",
+        "skills/misc/setup-pre-commit",
+        "skills/personal/edit-article",
+        "skills/personal/obsidian-vault",
+        "skills/productivity/caveman",
+        "skills/productivity/grill-me",
+        "skills/productivity/write-a-skill"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/multica-ai/andrej-karpathy-skills.git",
+      "skills": [
+        "skills/karpathy-guidelines"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/jakubkrehel/make-interfaces-feel-better.git",
+      "skills": [
+        "skills/make-interfaces-feel-better"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/blader/schematic.git",
+      "skills": [
+        "."
+      ]
+    },
+    {
+      "repo_url": "https://github.com/mattpocock/skills.git",
+      "skills": [
+        "skills/engineering/ask-matt",
+        "skills/engineering/code-review",
+        "skills/engineering/codebase-design",
+        "skills/engineering/diagnosing-bugs",
+        "skills/engineering/domain-modeling",
+        "skills/engineering/grill-with-docs",
+        "skills/engineering/implement",
+        "skills/engineering/implement-spec",
+        "skills/engineering/improve-codebase-architecture",
+        "skills/engineering/pr",
+        "skills/engineering/prototype",
+        "skills/engineering/research",
+        "skills/engineering/retro",
+        "skills/engineering/setup-matt-pocock-skills",
+        "skills/engineering/tdd",
+        "skills/engineering/to-spec",
+        "skills/engineering/to-tickets",
+        "skills/engineering/triage",
+        "skills/engineering/wayfinder",
+        "skills/engineering/wizard",
+        "skills/in-progress/chief-of-staff",
+        "skills/in-progress/claude-handoff",
+        "skills/in-progress/loop-me",
+        "skills/in-progress/perfect-docs",
+        "skills/in-progress/setup-ts-deep-modules",
+        "skills/in-progress/software-factory",
+        "skills/in-progress/writing-beats",
+        "skills/in-progress/writing-fragments",
+        "skills/in-progress/writing-shape",
+        "skills/misc/git-guardrails-claude-code",
+        "skills/misc/migrate-to-shoehorn",
+        "skills/misc/scaffold-exercises",
+        "skills/misc/setup-pre-commit",
+        "skills/productivity/grill-me",
+        "skills/productivity/grilling",
+        "skills/productivity/handoff",
+        "skills/productivity/teach",
+        "skills/productivity/to-questionnaire",
+        "skills/productivity/wait-what",
+        "skills/productivity/writing-for-agents"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/raphaelsalaja/userinterface-wiki.git",
+      "skills": [
+        "skills"
       ]
     }
   ]
